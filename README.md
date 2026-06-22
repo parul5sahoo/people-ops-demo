@@ -12,12 +12,12 @@ The suite is engineered using an **Isolated Dual-Engine Architecture** to guaran
 
 ```mermaid
 graph TD
-    subgraph Client Portals (Web Frontend)
+    subgraph "Client Portals (Web Frontend)"
         A[index.html - Portal Entry] -->|Select Candidate| B[candidate.html - Screener Room]
         A -->|Select Recruiter| C[invigilator.html - Command Center]
     end
 
-    subgraph FastAPI Multi-Engine Proxy (server.py)
+    subgraph "FastAPI Multi-Engine Proxy (server.py)"
         B -->|POST /api/chat| D[server.py]
         C -->|POST /api/chat| D
         C -->|POST /api/session/.../end| D
@@ -27,16 +27,16 @@ graph TD
         E -->|No| G[recruiter_agent_engine client]
     end
 
-    subgraph Vertex AI Reasoning Engines (us-east1)
+    subgraph "Vertex AI Reasoning Engines (us-east1)"
         F -->|Queries| H[Candidate Screening Engine]
         G -->|Queries| I[Recruiter Orchestrator Engine]
     end
 
-    subgraph GEAP Agent Registry (global)
+    subgraph "GEAP Agent Registry (global)"
         H & I -->|Secure JSON-RPC stdio| J[People Operations MCP Server]
     end
 
-    subgraph Relational Enterprise Databases (data/)
+    subgraph "Relational Enterprise Databases (data/)"
         J --> K[(candidates.csv)]
         J --> L[(benchmarks.csv)]
         J --> M[(jobs.csv)]
