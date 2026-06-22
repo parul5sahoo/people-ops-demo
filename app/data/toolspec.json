@@ -1,0 +1,136 @@
+{
+  "tools": [
+    {
+      "name": "list_candidates",
+      "description": "Lists all candidates in the system with their ID, name, role, and current interview stage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "annotations": {
+        "title": "List Candidates",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_candidate_details",
+      "description": "Retrieves full details for a specific candidate by candidate_id, including contact details, timezone, availability, recruiter notes, and merges in resume skills/experience.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "description": "The unique ID of the candidate (e.g. CAND-001)"
+          }
+        },
+        "required": ["candidate_id"]
+      },
+      "annotations": {
+        "title": "Get Candidate Details",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_jobs",
+      "description": "Lists all available enterprise job postings with basic info.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "annotations": {
+        "title": "List Jobs",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_job_details",
+      "description": "Retrieves complete details for a specific job posting by job_id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string",
+            "description": "The unique ID of the job posting (e.g. JOB-FE-01)"
+          }
+        },
+        "required": ["job_id"]
+      },
+      "annotations": {
+        "title": "Get Job Details",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_benchmarks",
+      "description": "Lists all top performer employee benchmarks with basic info.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "annotations": {
+        "title": "List Benchmarks",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_benchmark_details",
+      "description": "Retrieves complete details for a specific employee benchmark by employee_id.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "employee_id": {
+            "type": "string",
+            "description": "The unique ID of the employee benchmark (e.g. EMP-501)"
+          }
+        },
+        "required": ["employee_id"]
+      },
+      "annotations": {
+        "title": "Get Benchmark Details",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_rubrics",
+      "description": "Lists all available interview rubrics in the system, mapping them to Job IDs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "annotations": {
+        "title": "List Rubrics",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_rubric_details",
+      "description": "Retrieves the complete Markdown contents of the interview rubric for a specific Job ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "job_id": {
+            "type": "string",
+            "description": "The unique ID of the job posting (e.g. JOB-FE-01)"
+          }
+        },
+        "required": ["job_id"]
+      },
+      "annotations": {
+        "title": "Get Rubric Details",
+        "readOnlyHint": true,
+        "idempotentHint": true
+      }
+    }
+  ]
+}

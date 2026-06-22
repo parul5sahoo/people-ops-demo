@@ -1,0 +1,12 @@
+Candidate Name: Marcus Aurelius
+Candidate ID: CAND-005
+Applied Job ID: JOB-PM-01
+Target Role: Product Manager
+Extracted Experience: 2 years
+Extracted Skills: Product Strategy, Agile, Jira, Scrum, Market Analysis
+
+=== RESUME TEXT SUMMARY ===
+Associate Product Manager looking to step into a full PM role. 2 years managing sprint cycles and translating stakeholder feedback into clear product roadmaps.
+
+=== ADDITIONAL RECRUITER NOTES ===
+West coast US time zone. 8 AM PST is 8:30 PM IST (Late for HR).

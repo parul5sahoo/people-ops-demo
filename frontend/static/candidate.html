@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Screening Assessment - Candidate Room</title>
+  <meta name="description" content="Secure and focused voice-driven candidate screening session powered by Google Vertex AI.">
+  
+  <!-- Modern Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Shared Style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient glowing background shapes -->
+  <div class="glow-orb orb-purple"></div>
+  <div class="glow-orb orb-cyan"></div>
+  <div class="glow-orb orb-blue"></div>
+
+  <div class="app-container" style="max-width: 900px;">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-wrapper">
+          <i class="fa-solid fa-microphone logo-icon"></i>
+        </div>
+        <div class="brand-text">
+          <h1>AI Screening <span class="accent-text">Room</span></h1>
+          <p class="brand-tagline">Autonomous Voice Interview Studio</p>
+        </div>
+      </div>
+      <div class="system-status">
+        <div class="status-indicator">
+          <span class="pulse-dot blue" id="agent-pulse"></span>
+          <span class="status-label" id="agent-status">Session Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Board -->
+    <main class="glass-panel" style="min-height: 550px; display: flex; flex-direction: column; justify-content: center; position: relative;">
+      
+      <!-- Part A: Welcome & Setup (Visible initially) -->
+      <section class="candidate-setup-portal-box" id="candidate-setup-box">
+        <i class="fa-solid fa-circle-play"></i>
+        <h2>Your AI Screening Session</h2>
+        <p>You will participate in a short first-round voice interview with Avery, our AI Screening Recruiter. Please enter your details to initialize your session.</p>
+        
+        <form class="setup-form" onsubmit="event.preventDefault(); startCandidateScreening();" style="max-width: 450px; width: 100%; padding: 0;">
+          <div class="input-row" style="display: flex; gap: 16px; margin-bottom: 20px; text-align: left;">
+            <div class="input-group" style="flex: 1;">
+              <label for="cand-first-name"><i class="fa-solid fa-user"></i> First Name</label>
+              <input type="text" id="cand-first-name" required placeholder="e.g. Elena" style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: var(--text-color); font-family: var(--font-body); font-size: 14px; outline: none; margin-top: 6px; box-sizing: border-box;">
+            </div>
+            <div class="input-group" style="flex: 1;">
+              <label for="cand-last-name"><i class="fa-solid fa-user"></i> Last Name</label>
+              <input type="text" id="cand-last-name" required placeholder="e.g. Rostova" style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: var(--text-color); font-family: var(--font-body); font-size: 14px; outline: none; margin-top: 6px; box-sizing: border-box;">
+            </div>
+          </div>
+          <div id="setup-status-msg" style="color: #f87171; font-size: 13px; margin-bottom: 16px; font-weight: 500; text-align: left; display: none; line-height: 1.4;"></div>
+          <input type="hidden" id="cand-name" value="">
+          <input type="hidden" id="cand-role" value="">
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;" id="begin-assessment-btn">
+            <i class="fa-solid fa-play"></i> Begin Assessment
+          </button>
+        </form>
+      </section>
+
+      <!-- Part B: Main Screening Console (Hidden initially) -->
+      <section class="screen-panel" id="candidate-console-box" style="display: none; width: 100%; height: 100%; flex-grow: 1; padding: 24px;">
+        <div class="console-body" style="grid-template-columns: 1fr; gap: 20px; display: flex; flex-direction: column; height: 100%;">
+          
+          <!-- Top Area: Live Indicators & Target Profile -->
+          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--panel-border); padding-bottom: 12px;">
+            <div>
+              <h3 style="font-family: var(--font-heading); font-size: 16px;" id="disp-candidate-profile">Alex Mercer</h3>
+              <p style="font-size: 11px; color: var(--text-muted);" id="disp-candidate-role">Senior Software Engineer</p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+              <span class="live-badge" id="live-indicator"><span class="pulse-dot red"></span> ASSESSMENT LIVE</span>
+              <span class="status-indicator" style="font-size: 11px; padding: 4px 10px; font-weight: 500;" id="disp-session-code">session-xxxx</span>
+            </div>
+          </div>
+
+          <!-- Central Voice Wave Visualizer -->
+          <div class="visualizer-container" style="background: rgba(0,0,0,0.1); padding: 30px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.02);">
+            <div class="wave-outer-container">
+              <div class="visualizer-wave" id="visualizer-wave">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+              </div>
+            </div>
+            
+            <!-- Oversized microphone button -->
+            <button class="mic-button" id="mic-toggle-btn" onclick="toggleMicrophone()" style="width: 72px; height: 72px;">
+              <i class="fa-solid fa-microphone mic-icon" style="font-size: 24px;"></i>
+              <div class="ripple-ring r1"></div>
+              <div class="ripple-ring r2"></div>
+            </button>
+            
+            <p class="voice-instruction" id="voice-status-text">Microphone idle. Click to talk.</p>
+          </div>
+
+          <!-- Conversation Log -->
+          <div class="transcript-container" style="flex-grow: 1; min-height: 220px; display: flex; flex-direction: column;">
+            <div class="transcript-header">
+              <span><i class="fa-solid fa-align-left"></i> Screening Conversation Log</span>
+            </div>
+            <div class="transcript-messages" id="chat-messages-log" style="height: 180px;">
+              <!-- Initially populated dynamically -->
+            </div>
+            
+            <!-- Manual text fallback -->
+            <div class="manual-input-box" style="margin-top: 10px;">
+              <input type="text" id="manual-text-input" placeholder="Type a response or speak..." onkeydown="if(event.key === 'Enter') sendManualMessage()">
+              <button class="btn-send-manual" id="btn-manual-send" onclick="sendManualMessage()">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Collapsible Voice Synthesis control drawer -->
+  <div class="voice-selector-drawer glass-panel" id="voice-selector" style="max-width: 400px; margin: 0 auto; margin-top: 15px;">
+    <div class="voice-selector-header" onclick="toggleVoiceDrawer()">
+      <span><i class="fa-solid fa-circle-nodes"></i> Text-to-Speech Settings</span>
+      <i class="fa-solid fa-chevron-up toggle-arrow" id="voice-drawer-arrow"></i>
+    </div>
+    <div class="voice-selector-body" id="voice-drawer-body">
+      <div class="input-group select-group">
+        <label for="tts-voice">Voice</label>
+        <select id="tts-voice" onchange="changeVoice()"></select>
+      </div>
+      <div class="slider-row">
+        <div class="slider-group">
+          <label for="tts-rate">Speed: <span id="rate-val">1.0</span></label>
+          <input type="range" id="tts-rate" min="0.5" max="2" step="0.1" value="1.0" oninput="updateTTSParams()">
+        </div>
+        <div class="slider-group">
+          <label for="tts-pitch">Pitch: <span id="pitch-val">1.0</span></label>
+          <input type="range" id="tts-pitch" min="0.5" max="1.5" step="0.1" value="1.0" oninput="updateTTSParams()">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="candidate.js"></script>
+</body>
+</html>

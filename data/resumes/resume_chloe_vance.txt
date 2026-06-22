@@ -1,0 +1,12 @@
+Candidate Name: Chloe Vance
+Candidate ID: CAND-002
+Applied Job ID: JOB-UX-01
+Target Role: Lead UX Researcher
+Extracted Experience: 7 years
+Extracted Skills: User Research, Figma, Usability Testing, Information Architecture
+
+=== RESUME TEXT SUMMARY ===
+Lead UX Researcher with 7 years of enterprise SaaS experience. Proven track record of running end-to-end usability studies and translating insights into interactive Figma prototypes.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Time zone challenge. Her 09:00 AM EDT is 06:30 PM IST.

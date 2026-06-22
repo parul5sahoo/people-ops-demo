@@ -1,0 +1,10 @@
+Employee ID: EMP-112
+Current Role: Backend Engineer
+Matched Job ID: JOB-ENG-02
+Years at Company: 1.5
+Total Experience: 4 years
+Skills and Competencies: Go, PostgreSQL, Docker, REST APIs, Redis, Kafka
+Performance Rating: Strong Performer
+
+=== BACKGROUND SUMMARY ===
+Hired from a high-growth startup. Exceptional at debugging concurrency issues in Go and optimizing heavy relational databases.

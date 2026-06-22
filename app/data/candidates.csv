@@ -1,0 +1,11 @@
+candidate_id,name,email,phone,timezone,role,interview_stage,availability,notes
+CAND-001,Arjun Mehta,parulsahoo@google.com,+91 98765 43210,Asia/Kolkata,Senior Frontend Engineer,Technical Round 1,"[{'date': '2026-06-18', 'slots': ['10:00-12:00', '14:00-16:00']}, {'date': '2026-06-19', 'slots': ['11:00-13:00']}]",Ideal happy path candidate. Availability perfectly matches standard business hours.
+CAND-002,Chloe Vance,parulsahoo@google.com,+1 (555) 019-2834,America/New_York,Lead UX Researcher,Hiring Manager Interview,"[{'date': '2026-06-18', 'slots': ['09:00-11:00', '13:00-15:00']}]",Time zone challenge. Her 09:00 AM EDT is 06:30 PM IST.
+CAND-003,Siddharth Nair,parulsahoo@google.com,,Asia/Kolkata,DevOps Engineer,Technical Round 1,"[{'date': '2026-06-18', 'slots': ['14:00-15:00']}]",Missing phone number and tight 1-hour availability slot.
+CAND-004,Elena Rostova,parulsahoo@google.com,+49 89 242424,Europe/Berlin,Backend Engineer,Technical Round 2,"[{'date': '2026-06-18', 'slots': ['13:00-16:00']}, {'date': '2026-06-19', 'slots': ['14:00-17:00']}]",Standard European time zone candidate.
+CAND-005,Marcus Aurelius,parulsahoo@google.com,+1 (555) 321-7654,America/Los_Angeles,Product Manager,Screening,"[{'date': '2026-06-19', 'slots': ['08:00-10:00']}]",West coast US time zone. 8 AM PST is 8:30 PM IST (Late for HR).
+CAND-006,Priya Sharma,parulsahoo@google.com,+91 91234 56789,Asia/Kolkata,Data Scientist,Technical Round 1,"[{'date': '2026-06-18', 'slots': ['09:00-10:00', '16:00-18:00']}]",Local candidate with split availability.
+CAND-007,Yuki Tanaka,parulsahoo@google.com,+81 3 1234 5678,Asia/Tokyo,QA Engineer,Hiring Manager Interview,"[{'date': '2026-06-18', 'slots': ['09:00-12:00']}]",Early time zone. 9 AM JST is 5:30 AM IST.
+CAND-008,David Kim,parulsahoo@google.com,+1 (555) 789-0123,America/Chicago,Full Stack Developer,Screening,"[{'date': '2026-06-19', 'slots': ['10:00-12:00']}]",Central US time zone.
+CAND-009,Fatima Al-Mansoor,parulsahoo@google.com,+971 4 123 4567,Asia/Dubai,Engineering Manager,Final Round,"[{'date': '2026-06-18', 'slots': ['11:00-14:00']}]",Middle East time zone.
+CAND-010,Amara Diallo,parulsahoo@google.com,+44 20 7946 0958,Europe/London,Product Manager,Screening,[],Failure case. Provided no availability.

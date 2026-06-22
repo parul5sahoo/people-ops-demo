@@ -1,0 +1,12 @@
+Candidate Name: Amara Diallo
+Candidate ID: CAND-010
+Applied Job ID: JOB-PM-01
+Target Role: Product Manager
+Extracted Experience: 5 years
+Extracted Skills: Product Management, Strategy, Customer Discovery, SQL, A/B Testing
+
+=== RESUME TEXT SUMMARY ===
+Product Manager with 5 years scaling high-volume consumer mobile applications. Led cross-functional growth teams to optimize onboarding funnels using thorough A/B testing frameworks.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Failure case. Provided no availability.

@@ -1,0 +1,10 @@
+Employee ID: EMP-507
+Current Role: Engineering Manager
+Matched Job ID: JOB-MGR-01
+Years at Company: 3.5
+Total Experience: 9 years
+Skills and Competencies: Engineering Management, Agile, System Architecture, Mentorship
+Performance Rating: Outstanding
+
+=== BACKGROUND SUMMARY ===
+Respected leader who scaled our core squad from 4 to 12 engineers. Balances high-level software system design with deep focus on human professional growth.

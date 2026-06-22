@@ -1,0 +1,12 @@
+Candidate Name: Arjun Mehta
+Candidate ID: CAND-001
+Applied Job ID: JOB-FE-01
+Target Role: Senior Frontend Engineer
+Extracted Experience: 5 years
+Extracted Skills: JavaScript, React, TypeScript, Redux, HTML5, CSS3, Jest
+
+=== RESUME TEXT SUMMARY ===
+Senior Frontend Engineer with 5 years of experience building responsive web apps. Expert in React and TypeScript ecosystems. Spearheaded architecture migration to modern Redux Toolkit.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Ideal happy path candidate. Availability perfectly matches standard business hours.

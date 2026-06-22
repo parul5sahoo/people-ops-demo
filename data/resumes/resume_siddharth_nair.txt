@@ -1,0 +1,12 @@
+Candidate Name: Siddharth Nair
+Candidate ID: CAND-003
+Applied Job ID: JOB-OPS-01
+Target Role: DevOps Engineer
+Extracted Experience: 4 years
+Extracted Skills: Terraform, AWS, Docker, CI/CD, Linux, Bash
+
+=== RESUME TEXT SUMMARY ===
+DevOps Specialist focused on cloud infrastructure automation. 4 years of experience writing infrastructure as code with Terraform and managing Dockerized microservices on AWS.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Missing phone number and tight 1-hour availability slot.

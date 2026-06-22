@@ -1,0 +1,10 @@
+Employee ID: EMP-506
+Current Role: Full Stack Developer
+Matched Job ID: JOB-FS-01
+Years at Company: 2
+Total Experience: 4 years
+Skills and Competencies: React, Node.js, Express, MongoDB, JavaScript, AWS
+Performance Rating: Meets Expectations
+
+=== BACKGROUND SUMMARY ===
+Reliable product generalist. Consistently handles comprehensive feature releases from frontend interface builds down to database schema changes.

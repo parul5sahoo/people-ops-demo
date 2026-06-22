@@ -1,0 +1,19 @@
+Employee Name: Alan Turing
+Role: Lead Data Engineer & Cloud Architect (Top Performer)
+Department: Data Analytics & Infrastructure
+Rating: Outstanding (Consistent Top Performer)
+
+Professional Summary:
+Brilliant Lead Data Engineer and Architect with 8+ years of hands-on experience designing and operating petabyte-scale big data architectures. Alan excels in building distributed pipelines, schema modeling, query optimization, and implementing real-time streaming pipelines. Proponent of robust data governance, automated data quality, and secure cloud storage.
+
+Technical Skills:
+- Languages: Python, SQL, Java, Scala
+- Data Engines & Frameworks: Spark, Apache Beam, Flink, Hadoop
+- Databases: PostgreSQL, MongoDB, BigQuery, Cassandra
+- Cloud Infrastructure: Google Cloud Platform (GCP), Kubernetes, Terraform, Cloud Storage, Bigtable, Pub/Sub
+- Methodologies: ETL/ELT pipelines, schema design, database performance tuning, data governance, security IAM, automated CI/CD
+
+Core Competencies & Soft Skills:
+- Superb analytical problem-solving and deductive reasoning.
+- Clear technical writing and architecture diagrams.
+- Active collaborator with data scientists, machine learning engineers, and leadership to shape data-driven products.

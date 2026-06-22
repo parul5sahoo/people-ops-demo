@@ -1,0 +1,10 @@
+Employee ID: EMP-304
+Current Role: Data Scientist
+Matched Job ID: JOB-DATA-01
+Years at Company: 3
+Total Experience: 6 years
+Skills and Competencies: Python, PyTorch, HuggingFace, SQL, Pandas, AWS
+Performance Rating: Exceeds Expectations
+
+=== BACKGROUND SUMMARY ===
+Promoted internally. Successfully led the migration of legacy analytics models to modern frameworks. Strong production engineering baseline.

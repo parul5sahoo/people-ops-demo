@@ -1,0 +1,10 @@
+Employee ID: EMP-503
+Current Role: DevOps Engineer
+Matched Job ID: JOB-OPS-01
+Years at Company: 2
+Total Experience: 5 years
+Skills and Competencies: Terraform, AWS, Docker, Linux, CI/CD, Jenkins
+Performance Rating: Strong Performer
+
+=== BACKGROUND SUMMARY ===
+Re-architected our legacy deployment pipelines into fully automated Terraform scripts, cutting environment spin-up times from hours to minutes.

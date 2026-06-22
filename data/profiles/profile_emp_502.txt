@@ -1,0 +1,10 @@
+Employee ID: EMP-502
+Current Role: Lead UX Researcher
+Matched Job ID: JOB-UX-01
+Years at Company: 3
+Total Experience: 8 years
+Skills and Competencies: User Research, Figma, Usability Testing, User Journeys
+Performance Rating: Strong Performer
+
+=== BACKGROUND SUMMARY ===
+Deeply empathetic researcher. Revamped the user onboarding flow based on qualitative research, improving day-1 app conversion metrics by 25%.

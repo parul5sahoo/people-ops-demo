@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People Ops AI Suite - Recruiter Command Center</title>
+  <meta name="description" content="Recruiter Command Center for live monitoring of candidate assessments, AI resume matching, and calendar scheduling operations.">
+  
+  <!-- Modern Typography from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Shared Style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient glowing background shapes -->
+  <div class="glow-orb orb-purple"></div>
+  <div class="glow-orb orb-cyan"></div>
+  <div class="glow-orb orb-blue"></div>
+
+  <!-- Main Wide App Container for Recruiter Dashboard -->
+  <div class="app-container" style="max-width: 1300px; padding: 20px; height: 95vh; display: flex; flex-direction: column;">
+    <!-- Header -->
+    <header class="app-header" style="margin-bottom: 15px; flex-shrink: 0;">
+      <div class="brand">
+        <div class="logo-wrapper">
+          <i class="fa-solid fa-user-shield logo-icon" style="color: var(--accent-cyan);"></i>
+        </div>
+        <div class="brand-text">
+          <h1>Recruiter <span class="accent-text">Command Center</span></h1>
+          <p class="brand-tagline">AI Screener Supervision & Talent Operations Console</p>
+        </div>
+      </div>
+      <div class="system-status">
+        <div class="status-indicator">
+          <span class="pulse-dot blue" id="recruiter-pulse"></span>
+          <span class="status-label" id="recruiter-status">Console Connected</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard 3-Pane Grid -->
+    <div class="workspace-layout" style="display: grid; grid-template-columns: 310px 1fr 1fr; gap: 20px; flex-grow: 1; min-height: 0;">
+      
+      <!-- COLUMN 1: Session Selector & Monitor Controls -->
+      <aside class="glass-panel control-panel" style="display: flex; flex-direction: column; min-height: 0; max-height: 100%;">
+        <div class="panel-header">
+          <i class="fa-solid fa-list-check panel-header-icon" style="color: var(--accent-purple);"></i>
+          <h2>Active Assessments</h2>
+        </div>
+        
+        <!-- Live Session List container -->
+        <div style="flex-grow: 1; overflow-y: auto; padding: 15px; display: flex; flex-direction: column; gap: 10px;" id="sessions-list-container">
+          <!-- Populated dynamically via polling -->
+          <div style="text-align: center; color: var(--text-dark); font-size: 12px; padding: 20px 0;">
+            <i class="fa-solid fa-spinner fa-spin" style="margin-bottom: 8px; font-size: 16px;"></i>
+            <p>Loading candidate sessions...</p>
+          </div>
+        </div>
+
+        <!-- Manual Connect input -->
+        <div style="padding: 15px; border-top: 1px solid var(--panel-border); background: rgba(0,0,0,0.15);">
+          <div class="input-group" style="margin-bottom: 10px;">
+            <label for="manual-session-id" style="font-size: 10px;"><i class="fa-solid fa-key"></i> Direct Session Code</label>
+            <div style="display: flex; gap: 8px;">
+              <input type="text" id="manual-session-id" placeholder="e.g. session-3245" style="flex-grow: 1; padding: 8px 12px; font-size: 12px;">
+              <button class="btn btn-secondary" onclick="manualMonitorSession()" style="padding: 8px 12px; border-radius: 10px;">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <button class="btn btn-primary" id="btn-end-session" onclick="triggerEndSession()" disabled style="width: 100%; padding: 10px; font-size: 11px;">
+              <i class="fa-solid fa-circle-stop"></i> End Assessment Session
+            </button>
+            <button class="btn btn-secondary" onclick="fetchCandidateSessions()" style="width: 100%; padding: 8px; font-size: 11px;">
+              <i class="fa-solid fa-rotate"></i> Refresh Session List
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- COLUMN 2: Operations Area (Tabbed Workspace: Scheduler & Resume Matcher) -->
+      <main class="glass-panel" style="display: flex; flex-direction: column; min-height: 0; max-height: 100%;">
+        <div class="panel-header" style="padding: 14px 20px; flex-shrink: 0;">
+          <div class="tabs-header" style="width: 100%; margin-bottom: 0;">
+            <button class="tab-btn active" id="tab-btn-scheduler" onclick="switchTab('scheduler')">
+              <i class="fa-solid fa-calendar-days"></i> Avery Scheduler
+            </button>
+            <button class="tab-btn" id="tab-btn-matcher" onclick="switchTab('matcher')">
+              <i class="fa-solid fa-file-invoice"></i> Resume Matcher
+            </button>
+          </div>
+        </div>
+
+        <div style="flex-grow: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; min-height: 0;" id="tab-workspace-body">
+          
+          <!-- TAB 1 CONTENT: Avery Auto-Scheduler Specialist Chat -->
+          <div class="tab-content-pane active" id="pane-scheduler" style="display: flex; flex-direction: column; flex-grow: 1; min-height: 0; height: 100%;">
+            <div style="background: rgba(72, 202, 228, 0.04); border: 1px solid rgba(72, 202, 228, 0.1); border-radius: 10px; padding: 12px; margin-bottom: 12px; font-size: 11.5px; color: var(--text-muted); line-height: 1.5; flex-shrink: 0;">
+              <i class="fa-solid fa-circle-info" style="color: var(--accent-cyan); margin-right: 6px;"></i>
+              <strong>Avery Auto-Scheduler</strong> is equipped with secure Gmail and Google Calendar MCP integrations. Instruct Avery to look up schedule availabilities, check invitations, and send confirmation emails directly.
+            </div>
+
+            <!-- Scheduler Chat Log -->
+            <div class="transcript-messages" id="scheduler-chat-log" style="flex-grow: 1; min-height: 150px; background: rgba(0,0,0,0.1); border-radius: 12px; border: 1px solid var(--panel-border); padding: 15px; margin-bottom: 12px;">
+              <div class="message message-bot">
+                <div class="avatar"><i class="fa-solid fa-calendar-check" style="color: var(--accent-cyan);"></i></div>
+                <div class="message-content">
+                  <span class="sender-name">Avery Operations Assistant</span>
+                  <div class="text">Hello! I am your talent operations specialist, connected to Gmail and Calendar. I can check interview times, lookup coordinator schedules, draft and send invitations. How can I assist you with scheduling today?</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chat input fallbacks -->
+            <div class="manual-input-box" style="margin-top: auto; flex-shrink: 0;">
+              <input type="text" id="scheduler-text-input" placeholder="e.g. Schedule a sync tomorrow at 3 PM with Alex Mercer..." onkeydown="if(event.key === 'Enter') sendSchedulerMessage()" style="font-size: 12.5px;">
+              <button class="btn-send-manual" onclick="sendSchedulerMessage()" style="background: var(--accent-cyan);">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- TAB 2 CONTENT: Resume Matcher Comparator -->
+          <div class="tab-content-pane" id="pane-matcher" style="display: none; flex-direction: column; flex-grow: 1; min-height: 0; height: 100%;">
+            <div style="background: rgba(157, 78, 221, 0.04); border: 1px solid rgba(157, 78, 221, 0.1); border-radius: 10px; padding: 12px; margin-bottom: 15px; font-size: 11.5px; color: var(--text-muted); line-height: 1.5; flex-shrink: 0;">
+              <i class="fa-solid fa-circle-nodes" style="color: var(--accent-purple); margin-right: 6px;"></i>
+              Compare candidate resumes with high-performing profiles in our RAG database. Select a resume and a top-performer reference profile below to generate a comprehensive fit analysis.
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px; flex-shrink: 0;">
+              <div class="input-group">
+                <label for="select-resume"><i class="fa-solid fa-file-lines"></i> Candidate Resume</label>
+                <select id="select-resume" style="padding: 10px; font-size: 12px;">
+                  <!-- Loaded dynamically -->
+                  <option value="">Select candidate...</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="select-profile" style="color: var(--accent-cyan);"><i class="fa-solid fa-award"></i> Top Performer Profile</label>
+                <select id="select-profile" style="padding: 10px; font-size: 12px;">
+                  <!-- Loaded dynamically -->
+                  <option value="">Select benchmark profile...</option>
+                </select>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" id="btn-run-match" onclick="runResumeComparison()" style="width: 100%; padding: 12px; margin-bottom: 15px; font-size: 12.5px; flex-shrink: 0;">
+              <i class="fa-solid fa-magnifying-glass-chart"></i> Run AI Comparison & Fit Report
+            </button>
+
+            <!-- Comparator Output Box -->
+            <div style="flex-grow: 1; background: rgba(0,0,0,0.15); border-radius: 12px; border: 1px solid var(--panel-border); padding: 15px; overflow-y: auto;" id="matcher-report-box">
+              <div style="text-align: center; color: var(--text-dark); font-size: 12px; padding: 40px 0;" id="matcher-placeholder">
+                <i class="fa-solid fa-file-shield" style="font-size: 32px; color: rgba(255,255,255,0.05); margin-bottom: 10px; display: block;"></i>
+                <p>Select profiles and run comparison to generate fit report.</p>
+              </div>
+              <div id="matcher-report-content" class="report-markdown" style="display: none; font-size: 12.5px; line-height: 1.6; color: var(--text-main);">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+
+      <!-- COLUMN 3: Live Assessment Analytics & Telemetry -->
+      <aside class="glass-panel" style="display: flex; flex-direction: column; min-height: 0; max-height: 100%; position: relative;">
+        <div class="panel-header">
+          <i class="fa-solid fa-chart-line panel-header-icon" style="color: var(--accent-cyan);"></i>
+          <h2>Telemetry Monitor</h2>
+          <span class="live-badge" style="display: none;" id="active-live-badge"><span class="pulse-dot red"></span> MONITOR LIVE</span>
+        </div>
+
+        <!-- Telemetry body -->
+        <div style="flex-grow: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 18px; min-height: 0;" id="telemetry-wrapper">
+          
+          <!-- State 1: No monitored session (placeholder) -->
+          <div id="telemetry-placeholder" style="text-align: center; color: var(--text-dark); margin: auto; padding: 40px 0;">
+            <i class="fa-solid fa-desktop" style="font-size: 40px; color: rgba(255,255,255,0.05); margin-bottom: 12px; display: block;"></i>
+            <h3 style="font-size: 14px; font-weight: 600; color: var(--text-muted); margin-bottom: 6px;">No Monitored Session</h3>
+            <p style="font-size: 11px; max-width: 220px; margin: auto;">Select an active candidate from the list on the left to witness real-time screening evaluation.</p>
+          </div>
+
+          <!-- State 2: Active Session Monitor Panel (Hidden initially) -->
+          <div id="telemetry-content" style="display: none; flex-direction: column; gap: 15px; width: 100%; height: 100%;">
+            
+            <!-- Live Candidate Header -->
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 12px; border-bottom: 1px solid var(--panel-border);">
+              <div>
+                <h3 id="mon-cand-name" style="font-family: var(--font-heading); font-size: 16px; font-weight: 700;">Alex Mercer</h3>
+                <p id="mon-cand-role" style="font-size: 11px; color: var(--text-muted);">Senior Software Engineer</p>
+              </div>
+              <div style="text-align: right;">
+                <span id="mon-session-id" class="status-indicator" style="font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 4px; background: rgba(255,255,255,0.05);">session-xxxx</span>
+                <p id="mon-session-status" style="font-size: 9px; color: var(--accent-cyan); font-weight: 700; margin-top: 4px; text-transform: uppercase;">ACTIVE</p>
+              </div>
+            </div>
+
+            <!-- Sentiment Indicator Row -->
+            <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.1); padding: 10px 14px; border-radius: 10px; border: 1px solid var(--panel-border);">
+              <span style="font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Candidate Sentiment</span>
+              <div style="display: flex; align-items: center; gap: 6px;">
+                <span id="mon-sentiment-dot" class="pulse-dot blue"></span>
+                <span id="mon-sentiment" style="font-size: 12px; font-weight: 700; color: var(--text-main);">Neutral</span>
+              </div>
+            </div>
+
+            <!-- Dynamic Evaluation Progress Sliders/Bars -->
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <h4 style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--text-dark); letter-spacing: 0.5px;">Avery Keyword Rubric Scoring</h4>
+              
+              <!-- Slider 1: Skills -->
+              <div style="display: flex; flex-direction: column; gap: 4px;">
+                <div style="display: flex; justify-content: space-between; font-size: 11px;">
+                  <span style="color: var(--text-muted); font-weight: 500;">Technical Skill Matches</span>
+                  <span id="score-val-skills" style="font-weight: 700; color: var(--accent-purple);">10%</span>
+                </div>
+                <div style="height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                  <div id="score-bar-skills" style="height: 100%; width: 10%; background: linear-gradient(90deg, var(--accent-purple), #b37feb); border-radius: 10px; transition: width 0.8s cubic-bezier(0.15, 0.8, 0.25, 1);"></div>
+                </div>
+              </div>
+
+              <!-- Slider 2: Experience -->
+              <div style="display: flex; flex-direction: column; gap: 4px;">
+                <div style="display: flex; justify-content: space-between; font-size: 11px;">
+                  <span style="color: var(--text-muted); font-weight: 500;">Relevant Experience</span>
+                  <span id="score-val-experience" style="font-weight: 700; color: var(--accent-cyan);">10%</span>
+                </div>
+                <div style="height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                  <div id="score-bar-experience" style="height: 100%; width: 10%; background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue)); border-radius: 10px; transition: width 0.8s cubic-bezier(0.15, 0.8, 0.25, 1);"></div>
+                </div>
+              </div>
+
+              <!-- Slider 3: Communication -->
+              <div style="display: flex; flex-direction: column; gap: 4px;">
+                <div style="display: flex; justify-content: space-between; font-size: 11px;">
+                  <span style="color: var(--text-muted); font-weight: 500;">Communication & Articulation</span>
+                  <span id="score-val-communication" style="font-weight: 700; color: var(--accent-blue);">10%</span>
+                </div>
+                <div style="height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                  <div id="score-bar-communication" style="height: 100%; width: 10%; background: linear-gradient(90deg, var(--accent-blue), #028090); border-radius: 10px; transition: width 0.8s cubic-bezier(0.15, 0.8, 0.25, 1);"></div>
+                </div>
+              </div>
+
+              <!-- Slider 4: Cultural Fit -->
+              <div style="display: flex; flex-direction: column; gap: 4px;">
+                <div style="display: flex; justify-content: space-between; font-size: 11px;">
+                  <span style="color: var(--text-muted); font-weight: 500;">Organizational/Team Fit</span>
+                  <span id="score-val-fit" style="font-weight: 700; color: var(--accent-magenta);">10%</span>
+                </div>
+                <div style="height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                  <div id="score-bar-fit" style="height: 100%; width: 10%; background: linear-gradient(90deg, var(--accent-magenta), #ff85a1); border-radius: 10px; transition: width 0.8s cubic-bezier(0.15, 0.8, 0.25, 1);"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Speech Transcripts -->
+            <div style="display: flex; flex-direction: column; flex-grow: 1; min-height: 130px; max-height: 200px;">
+              <h4 style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--text-dark); letter-spacing: 0.5px; margin-bottom: 6px;">Live Screener Transcript Feed</h4>
+              <div style="flex-grow: 1; background: rgba(0,0,0,0.1); border: 1px solid var(--panel-border); border-radius: 10px; padding: 10px; overflow-y: auto; font-size: 11.5px; display: flex; flex-direction: column; gap: 8px;" id="live-transcripts-feed">
+                <div style="text-align: center; color: var(--text-dark); padding: 20px 0; font-style: italic;">No transcript messages yet. Interview is waiting to begin.</div>
+              </div>
+            </div>
+
+            <!-- Final Evaluation Scorecard Summary (Fades in when complete) -->
+            <div id="final-scorecard-panel" style="display: none; background: linear-gradient(135deg, rgba(72, 202, 228, 0.12), rgba(157, 78, 221, 0.12)); border: 1px dashed rgba(72, 202, 228, 0.3); border-radius: 14px; padding: 14px; margin-top: 10px; animation: glow-fade-in 0.6s ease forwards;">
+              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 8px;">
+                <i class="fa-solid fa-medal" style="color: var(--accent-cyan); font-size: 16px;"></i>
+                <h4 style="font-family: var(--font-heading); font-size: 13px; font-weight: 700; color: var(--text-main); margin-bottom: 0;">Final AI Assessment Scorecard</h4>
+              </div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <span style="font-size: 11px; color: var(--text-muted);">Overall Screener Score</span>
+                <span id="card-avg-score" style="font-family: var(--font-heading); font-size: 22px; font-weight: 800; color: var(--accent-cyan);">75%</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <span style="font-size: 11px; color: var(--text-muted);">Recruitment Recommendation</span>
+                <span id="card-recommendation" class="rubric-badge cyan" style="font-size: 9.5px; font-weight: 800; padding: 3px 10px;">STRONG HIRE</span>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 5px;">
+                <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--text-muted);">Key Insights</span>
+                <ul id="card-insights" style="font-size: 11px; color: var(--text-muted); padding-left: 15px; margin: 0; line-height: 1.4; display: flex; flex-direction: column; gap: 4px;">
+                  <!-- Bullets -->
+                </ul>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <style>
+    @keyframes glow-fade-in {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Beautiful style overlays for list items */
+    .session-item-row {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 12px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+    .session-item-row:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+      transform: translateY(-2px);
+    }
+    .session-item-row.selected-monitored {
+      background: rgba(72, 202, 228, 0.08);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 10px rgba(72, 202, 228, 0.15);
+    }
+    
+    /* Recruiter message styles inside center scheduler chat */
+    .message-user {
+      display: flex;
+      flex-direction: row-reverse;
+      gap: 12px;
+      align-self: flex-end;
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .message-user .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-purple), #b37feb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .message-user .message-content {
+      background: rgba(157, 78, 221, 0.1);
+      border: 1px solid rgba(157, 78, 221, 0.15);
+      border-radius: 12px 0 12px 12px;
+      padding: 10px 14px;
+      max-width: 80%;
+      text-align: right;
+    }
+    .message-user .sender-name {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent-purple);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .message-user .text {
+      font-size: 12px;
+      color: var(--text-main);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+
+    .message-bot {
+      display: flex;
+      gap: 12px;
+      align-self: flex-start;
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .message-bot .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .message-bot .message-content {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--panel-border);
+      border-radius: 0 12px 12px 12px;
+      padding: 10px 14px;
+      max-width: 80%;
+    }
+    .message-bot .sender-name {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .message-bot .text {
+      font-size: 12px;
+      color: var(--text-main);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    
+    /* Report markdown layout */
+    .report-markdown h3 {
+      font-size: 13px;
+      color: var(--accent-cyan);
+      margin-top: 15px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--panel-border);
+      padding-bottom: 4px;
+    }
+    .report-markdown h4 {
+      font-size: 12px;
+      color: var(--accent-purple);
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+    .report-markdown p {
+      margin-bottom: 8px;
+    }
+    .report-markdown ul, .report-markdown ol {
+      padding-left: 18px;
+      margin-bottom: 10px;
+    }
+    .report-markdown li {
+      margin-bottom: 4px;
+    }
+  </style>
+
+  <!-- Control Script -->
+  <script src="invigilator.js?v=1"></script>
+</body>
+</html>

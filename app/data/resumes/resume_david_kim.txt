@@ -1,0 +1,12 @@
+Candidate Name: David Kim
+Candidate ID: CAND-008
+Applied Job ID: JOB-FS-01
+Target Role: Full Stack Developer
+Extracted Experience: 3 years
+Extracted Skills: React, Node.js, Express, MongoDB, JavaScript, AWS
+
+=== RESUME TEXT SUMMARY ===
+Full Stack Developer with 3 years managing MERN stack architectures. Balanced experience across building slick client-side UIs and scalable REST APIs.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Central US time zone.

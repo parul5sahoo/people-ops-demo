@@ -1,0 +1,12 @@
+Candidate Name: Elena Rostova
+Candidate ID: CAND-004
+Applied Job ID: JOB-ENG-02
+Target Role: Backend Engineer
+Extracted Experience: 4 years
+Extracted Skills: Go, Golang, PostgreSQL, Redis, Microservices, Docker
+
+=== RESUME TEXT SUMMARY ===
+Backend Software Engineer with 4 years designing distributed systems. Proficient in Go and relational database design. Highly skilled in writing concurrent microservices.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Standard European time zone candidate.

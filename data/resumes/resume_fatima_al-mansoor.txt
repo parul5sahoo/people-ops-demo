@@ -1,0 +1,12 @@
+Candidate Name: Fatima Al-Mansoor
+Candidate ID: CAND-009
+Applied Job ID: JOB-MGR-01
+Target Role: Engineering Manager
+Extracted Experience: 8 years
+Extracted Skills: Engineering Management, Agile leadership, System Architecture, Mentorship, Budgeting
+
+=== RESUME TEXT SUMMARY ===
+Engineering Manager with 8 years of total software experience (3 years in leadership). Managed cross-functional squads of 10+ engineers. Championed technical roadmaps and mentorship programs.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Middle East time zone.

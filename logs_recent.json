@@ -1,0 +1,4002 @@
+[
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-938",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:12.112992271Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: \u001b[0m",
+    "timestamp": "2026-06-16T12:29:12.211794380Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-937",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:12.112992271Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "ERROR: build step 3 \"gcr.io/cloud-builders/docker\" failed: step exited with non-zero status: 1",
+    "timestamp": "2026-06-16T12:29:12.088311827Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-936",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:12.112992271Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "ERROR",
+    "timestamp": "2026-06-16T12:29:12.088284490Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-935",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:12.112992271Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Finished Step #3",
+    "timestamp": "2026-06-16T12:29:12.088093590Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-934",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: The command '/bin/sh -c if [ \"${GOOGLE_CLOUD_DEPLOYMENT_SOURCE}\" = \"SOURCE_ARCHIVE\" ] || [ \"${GOOGLE_CLOUD_DEPLOYMENT_SOURCE}\" = \"DEVELOPER_CONNECT\" ] || [ \"${GOOGLE_CLOUD_DEPLOYMENT_SOURCE}\" = \"ADK_CONFIG\" ]; then       CODE_ROOT=\".\";     else       CODE_ROOT=\"./user_code\";     fi;     REQUIREMENTS_FILE_PATH=\"${CODE_ROOT}/${GOOGLE_CLOUD_REQUIREMENTS_FILE}\";     if [ -f \"${REQUIREMENTS_FILE_PATH}\" ]; then       echo \"Found user requirements file at ${REQUIREMENTS_FILE_PATH}:\";       cat \"${REQUIREMENTS_FILE_PATH}\";       poetry run pip install -r \"${REQUIREMENTS_FILE_PATH}\" || exit 1;     else       echo \"User requirements file ${REQUIREMENTS_FILE_PATH} not found. Skipping user requirements install.\";     fi;     DEFAULT_ADK_REQUIREMENTS=\"template_app/adk/requirements.txt\";     if [ \"${GOOGLE_CLOUD_DEPLOYMENT_SOURCE}\" = \"ADK_CONFIG\" ]; then       if poetry run python -c 'import google.adk, vertexai.agent_engines' >/dev/null 2>&1; then         echo \"`google.adk` and `vertexai.agent_engines` are already installed. Skipping installation of default ADK requirements to avoid version conflicts.\";       else         echo \"Installing default ADK requirements from ${DEFAULT_ADK_REQUIREMENTS}...\";         poetry run pip install -r \"${DEFAULT_ADK_REQUIREMENTS}\" || exit 1;       fi;     fi' returned a non-zero code: 1",
+    "timestamp": "2026-06-16T12:29:11.882153974Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-933",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: \u001b[0m\u001b[91mERROR: No matching distribution found for litellm==1.85.6",
+    "timestamp": "2026-06-16T12:29:11.333323810Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-932",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: \u001b[0m\u001b[91mERROR: Could not find a version that satisfies the requirement litellm==1.85.6 (from versions: 0.1.0, 0.1.1, 0.1.2, 0.1.3, 0.1.31, 0.1.32, 0.1.34, 0.1.201, 0.1.202, 0.1.203, 0.1.204, 0.1.205, 0.1.206, 0.1.207, 0.1.208, 0.1.209, 0.1.210, 0.1.211, 0.1.212, 0.1.213, 0.1.214, 0.1.215, 0.1.216, 0.1.217, 0.1.218, 0.1.219, 0.1.220, 0.1.221, 0.1.222, 0.1.223, 0.1.224, 0.1.225, 0.1.226, 0.1.227, 0.1.228, 0.1.229, 0.1.230, 0.1.231, 0.1.232, 0.1.233, 0.1.234, 0.1.235, 0.1.236, 0.1.237, 0.1.238, 0.1.330, 0.1.331, 0.1.341, 0.1.343, 0.1.345, 0.1.347, 0.1.348, 0.1.349, 0.1.351, 0.1.352, 0.1.353, 0.1.354, 0.1.356, 0.1.360, 0.1.361, 0.1.362, 0.1.363, 0.1.364, 0.1.365, 0.1.366, 0.1.367, 0.1.368, 0.1.369, 0.1.370, 0.1.371, 0.1.372, 0.1.373, 0.1.375, 0.1.376, 0.1.379, 0.1.380, 0.1.381, 0.1.383, 0.1.384, 0.1.385, 0.1.386, 0.1.387, 0.1.388, 0.1.389, 0.1.392, 0.1.393, 0.1.394, 0.1.398, 0.1.399, 0.1.400, 0.1.401, 0.1.402, 0.1.403, 0.1.404, 0.1.405, 0.1.410, 0.1.411, 0.1.412, 0.1.415, 0.1.419, 0.1.420, 0.1.421, 0.1.422, 0.1.424, 0.1.425, 0.1.426, 0.1.429, 0.1.433, 0.1.434, 0.1.435, 0.1.436, 0.1.437, 0.1.438, 0.1.439, 0.1.440, 0.1.441, 0.1.442, 0.1.443, 0.1.444, 0.1.445, 0.1.446, 0.1.447, 0.1.448, 0.1.449, 0.1.450, 0.1.451, 0.1.452, 0.1.456, 0.1.457, 0.1.459, 0.1.460, 0.1.461, 0.1.464, 0.1.465, 0.1.475, 0.1.477, 0.1.479, 0.1.480, 0.1.481, 0.1.482, 0.1.486, 0.1.487, 0.1.488, 0.1.490, 0.1.491, 0.1.492, 0.1.493, 0.1.494, 0.1.495, 0.1.497, 0.1.500, 0.1.501, 0.1.504, 0.1.507, 0.1.508, 0.1.509, 0.1.510, 0.1.511, 0.1.512, 0.1.516, 0.1.517, 0.1.518, 0.1.520, 0.1.525, 0.1.530, 0.1.531, 0.1.533, 0.1.535, 0.1.536, 0.1.537, 0.1.538, 0.1.544, 0.1.546, 0.1.547, 0.1.548, 0.1.549, 0.1.550, 0.1.551, 0.1.552, 0.1.553, 0.1.554, 0.1.555, 0.1.556, 0.1.557, 0.1.558, 0.1.559, 0.1.560, 0.1.561, 0.1.562, 0.1.563, 0.1.567, 0.1.568, 0.1.569, 0.1.570, 0.1.574, 0.1.578, 0.1.580, 0.1.582, 0.1.583, 0.1.585, 0.1.586, 0.1.587, 0.1.590, 0.1.591, 0.1.593, 0.1.595, 0.1.596, 0.1.597, 0.1.598, 0.1.600, 0.1.601, 0.1.604, 0.1.605, 0.1.607, 0.1.609, 0.1.610, 0.1.615, 0.1.618, 0.1.619, 0.1.620, 0.1.621, 0.1.623, 0.1.624, 0.1.625, 0.1.626, 0.1.629, 0.1.630, 0.1.631, 0.1.632, 0.1.634, 0.1.635, 0.1.636, 0.1.638, 0.1.639, 0.1.641, 0.1.642, 0.1.643, 0.1.644, 0.1.645, 0.1.646, 0.1.647, 0.1.648, 0.1.649, 0.1.650, 0.1.651, 0.1.652, 0.1.674, 0.1.680, 0.1.681, 0.1.683, 0.1.685, 0.1.686, 0.1.687, 0.1.689, 0.1.690, 0.1.692, 0.1.693, 0.1.696, 0.1.697, 0.1.698, 0.1.700.dev0, 0.1.700.dev1, 0.1.700.dev2, 0.1.700.dev3, 0.1.700.dev4, 0.1.700.dev5, 0.1.700, 0.1.702, 0.1.704, 0.1.706, 0.1.714.dev1, 0.1.714, 0.1.715, 0.1.716, 0.1.719, 0.1.720, 0.1.721, 0.1.723, 0.1.724, 0.1.729, 0.1.736, 0.1.738, 0.1.743, 0.1.745, 0.1.746, 0.1.747, 0.1.748, 0.1.749, 0.1.750, 0.1.751, 0.1.758, 0.1.765, 0.1.769, 0.1.772, 0.1.774, 0.1.780, 0.1.781, 0.1.784, 0.1.786, 0.1.788, 0.1.789, 0.1.793, 0.1.794, 0.1.805, 0.1.806, 0.1.807, 0.1.813, 0.1.814, 0.1.815, 0.1.816, 0.1.817, 0.1.818, 0.1.819, 0.1.820, 0.1.821, 0.1.824, 0.2.5, 0.2.6, 0.3.0, 0.3.1, 0.4.0, 0.4.4, 0.5.2, 0.5.3, 0.5.4, 0.5.6, 0.6.0, 0.6.1, 0.6.2, 0.6.6, 0.7.1.dev1, 0.7.1.dev2, 0.7.1.dev3, 0.7.1, 0.7.3, 0.7.4, 0.7.5, 0.7.9, 0.7.10, 0.8.0, 0.8.1, 0.8.2, 0.8.3, 0.8.4, 0.8.5, 0.8.6, 0.9.0, 0.9.1, 0.9.2.dev1, 0.9.2, 0.10.0, 0.10.1, 0.11.1, 0.12.4.dev1, 0.12.4.dev2, 0.12.4, 0.12.5.dev1, 0.12.5, 0.12.7.dev1, 0.12.7, 0.12.8, 0.12.9, 0.12.10, 0.12.11, 0.12.12, 0.13.0, 0.13.1.dev1, 0.13.1.dev2, 0.13.1.dev3, 0.13.1, 0.13.2.dev1, 0.13.2, 0.13.3.dev1, 0.13.3.dev2, 0.13.6.dev1, 0.13.6.dev2, 0.13.6.dev3, 0.13.7.dev1, 0.14.0.dev1, 0.14.0, 0.14.1, 1.0.0.dev1, 1.0.0, 1.0.3.dev1, 1.0.3, 1.1.0, 1.1.1, 1.1.2, 1.1.3, 1.2.0, 1.3.1, 1.3.3.dev1, 1.3.3.dev2, 1.3.3.dev3, 1.3.3, 1.4.0, 1.6.0, 1.7.1, 1.7.2, 1.7.3, 1.7.4, 1.7.5, 1.7.6, 1.7.7, 1.7.8, 1.7.9, 1.7.11, 1.7.12, 1.8.1, 1.9.dev0, 1.9.0, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 1.9.5, 1.10.dev11, 1.10.0, 1.10.1, 1.10.2, 1.10.3, 1.10.4, 1.10.6, 1.10.8, 1.10.9, 1.10.10, 1.10.11, 1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.12.2, 1.12.3, 1.12.5.dev1, 1.12.5, 1.12.6.dev1, 1.12.6.dev2, 1.12.6.dev3, 1.12.6.dev4, 1.12.6.dev5, 1.13.2, 1.14.0.dev1, 1.14.0, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.14.5.dev1, 1.14.5, 1.14.6, 1.14.7, 1.14.8, 1.14.9, 1.14.10, 1.15.0, 1.15.1, 1.15.2, 1.15.3, 1.15.6, 1.15.7, 1.15.8, 1.15.10, 1.16.0, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.16.6, 1.16.7, 1.16.8, 1.16.9, 1.16.11, 1.16.12, 1.16.18, 1.16.19, 1.16.20, 1.16.21, 1.17.0, 1.17.2, 1.17.3, 1.17.4, 1.17.5, 1.17.9, 1.18.0, 1.18.1, 1.18.2, 1.18.6, 1.18.7, 1.18.8, 1.18.13.dev1, 1.18.13.dev4, 1.18.13.dev5, 1.18.13, 1.18.14.dev8, 1.19.4, 1.20.0, 1.20.5, 1.20.6, 1.20.7, 1.20.8, 1.20.9, 1.21.4.dev1, 1.21.6, 1.21.7, 1.22.3, 1.22.5, 1.23.0, 1.23.1, 1.23.2, 1.23.3, 1.23.5, 1.23.15, 1.23.16, 1.24.3, 1.24.5, 1.25.0, 1.25.1, 1.25.2, 1.26.0, 1.26.1, 1.26.3, 1.26.8, 1.26.13, 1.27.1.dev9, 1.27.1.dev11, 1.27.1.dev30, 1.27.1.dev31, 1.27.1.dev40, 1.27.1.dev50, 1.27.1.dev60, 1.27.4, 1.27.6, 1.27.8, 1.28.0, 1.28.1, 1.28.4, 1.28.10, 1.28.11, 1.28.13, 1.29.1, 1.29.3, 1.29.4.dev1, 1.29.7.dev3, 1.30.0, 1.30.1.dev5, 1.30.1.dev6, 1.30.1, 1.30.3, 1.30.7, 1.31.2.dev10, 1.31.2, 1.31.3, 1.31.6, 1.31.8, 1.31.13.dev1, 1.31.13.dev2, 1.31.13.dev3, 1.31.13.dev10, 1.31.14.dev2, 1.31.14.dev3, 1.31.14.dev4, 1.31.14.dev5, 1.31.14.dev6, 1.31.14.dev8, 1.31.14.dev9, 1.31.14, 1.31.15.dev2, 1.31.17, 1.32.1, 1.32.4, 1.32.5.dev1, 1.32.9, 1.33.4, 1.33.5.dev1, 1.33.9, 1.34.0, 1.34.1, 1.34.3, 1.34.4, 1.34.6, 1.34.8, 1.34.11, 1.34.16, 1.34.18, 1.34.21, 1.34.22, 1.34.25, 1.34.29, 1.34.37, 1.34.39, 1.34.42, 1.35.0.dev1, 1.35.0, 1.35.1, 1.35.2, 1.35.3, 1.35.5, 1.35.7, 1.35.8, 1.35.12, 1.35.17, 1.35.18, 1.35.20, 1.35.21, 1.35.22, 1.35.23, 1.35.26, 1.35.28, 1.35.31, 1.35.32, 1.35.35, 1.35.36, 1.35.38, 1.36.0, 1.36.1, 1.36.2, 1.36.4, 1.37.0, 1.37.2, 1.37.3, 1.37.7, 1.37.9, 1.37.12, 1.37.14, 1.37.16, 1.37.19, 1.37.20, 1.38.0, 1.38.1, 1.38.3, 1.38.4, 1.38.5, 1.38.7, 1.38.8, 1.38.10, 1.38.11, 1.38.12, 1.39.2, 1.39.3, 1.39.4, 1.39.5.dev1, 1.39.5, 1.39.6, 1.40.0.dev1, 1.40.0, 1.40.1.dev1, 1.40.1, 1.40.2, 1.40.3, 1.40.4, 1.40.5, 1.40.6, 1.40.7, 1.40.8, 1.40.9, 1.40.10, 1.40.11, 1.40.12, 1.40.13, 1.40.14, 1.40.15, 1.40.16, 1.40.17, 1.40.19, 1.40.20, 1.40.21, 1.40.22, 1.40.24, 1.40.25, 1.40.26, 1.40.27, 1.40.28, 1.40.29, 1.40.31, 1.41.0, 1.41.1, 1.41.2, 1.41.3, 1.41.4, 1.41.5, 1.41.6, 1.41.7, 1.41.8, 1.41.11, 1.41.12, 1.41.13, 1.41.14, 1.41.15.dev2, 1.41.15, 1.41.17, 1.41.18, 1.41.19, 1.41.20, 1.41.21, 1.41.22, 1.41.23, 1.41.24, 1.41.25, 1.41.26, 1.41.27, 1.41.28, 1.42.0, 1.42.1, 1.42.2, 1.42.3, 1.42.4, 1.42.5, 1.42.6, 1.42.7, 1.42.8, 1.42.9, 1.42.10, 1.42.11, 1.42.12, 1.43.0, 1.43.1, 1.43.2, 1.43.3, 1.43.4, 1.43.5, 1.43.6, 1.43.7, 1.43.9, 1.43.10, 1.43.12, 1.43.13, 1.43.15, 1.43.16, 1.43.17, 1.43.18, 1.43.19, 1.44.1, 1.44.2, 1.44.3, 1.44.4, 1.44.5, 1.44.6, 1.44.7, 1.44.8, 1.44.9, 1.44.10, 1.44.11, 1.44.12, 1.44.13, 1.44.14, 1.44.15, 1.44.16, 1.44.17, 1.44.18, 1.44.19, 1.44.21, 1.44.22, 1.44.23, 1.44.24, 1.44.25, 1.44.26, 1.44.27, 1.44.28, 1.45.0, 1.46.0, 1.46.1, 1.46.2, 1.46.4, 1.46.5, 1.46.6, 1.46.7, 1.46.8, 1.47.0, 1.47.1, 1.47.2, 1.48.0, 1.48.1, 1.48.2, 1.48.3, 1.48.4, 1.48.5, 1.48.6, 1.48.7, 1.48.8, 1.48.9, 1.48.10, 1.48.11, 1.48.12, 1.48.14, 1.48.15, 1.48.16, 1.48.17, 1.48.18, 1.48.19, 1.49.0, 1.49.1, 1.49.2, 1.49.3, 1.49.4, 1.49.5, 1.49.6, 1.49.7, 1.50.0, 1.50.1, 1.50.2, 1.50.4, 1.51.0, 1.51.1, 1.51.2, 1.51.3, 1.52.0, 1.52.1, 1.52.2, 1.52.3, 1.52.4, 1.52.5, 1.52.6, 1.52.8, 1.52.9, 1.52.10, 1.52.11, 1.52.12, 1.52.14, 1.52.15, 1.52.16, 1.53.1.dev1, 1.53.1, 1.53.2, 1.53.3, 1.53.4, 1.53.5, 1.53.6, 1.53.7, 1.53.8, 1.53.9, 1.54.0, 1.54.1, 1.55.0, 1.55.1, 1.55.2, 1.55.3, 1.55.4, 1.55.6, 1.55.7, 1.55.8, 1.55.9, 1.55.10, 1.55.11, 1.55.12, 1.56.2, 1.56.3, 1.56.4, 1.56.5, 1.56.6, 1.56.8.dev4, 1.56.8.dev5, 1.56.8.dev6, 1.56.8.dev7, 1.56.8, 1.56.9, 1.56.10, 1.57.0, 1.57.1, 1.57.2, 1.57.3, 1.57.4, 1.57.5, 1.57.7.dev1, 1.57.7, 1.57.8, 1.57.10, 1.57.11, 1.58.0, 1.58.1, 1.58.2, 1.58.4, 1.59.0, 1.59.1.dev1, 1.59.1, 1.59.2, 1.59.3, 1.59.5, 1.59.6, 1.59.7, 1.59.8, 1.59.9, 1.59.10.dev1, 1.59.10, 1.59.12, 1.60.0, 1.60.2, 1.60.4, 1.60.5, 1.60.6, 1.60.7, 1.60.8, 1.60.9, 1.61.0.dev1, 1.61.0, 1.61.1, 1.61.2, 1.61.3, 1.61.4, 1.61.5, 1.61.6, 1.61.7, 1.61.8, 1.61.9, 1.61.11, 1.61.13, 1.61.15, 1.61.16, 1.61.17, 1.61.19, 1.61.20, 1.62.1, 1.62.4, 1.63.0.dev12, 1.63.0, 1.63.2, 1.63.3, 1.63.4.dev1, 1.63.5, 1.63.6, 1.63.7, 1.63.8, 1.63.11.dev1, 1.63.11, 1.63.12, 1.63.14, 1.64.1, 1.65.0, 1.65.0.post1, 1.65.1, 1.65.3, 1.65.4, 1.65.4.post1, 1.65.5, 1.65.6, 1.65.7, 1.65.8, 1.66.0, 1.66.1, 1.66.2, 1.66.3, 1.67.0, 1.67.0.post1, 1.67.1, 1.67.2, 1.67.4.dev1, 1.67.4, 1.67.4.post1, 1.67.5, 1.67.6, 1.68.0, 1.68.1.dev1, 1.68.1, 1.68.2, 1.69.0, 1.69.1, 1.69.2, 1.69.3, 1.70.0, 1.70.2, 1.70.4, 1.71.0, 1.71.1, 1.71.2, 1.71.3, 1.72.0, 1.72.1, 1.72.2, 1.72.2.post1, 1.72.3, 1.72.4, 1.72.5.dev1, 1.72.5.dev2, 1.72.5.dev3, 1.72.6, 1.72.6.post1, 1.72.6.post2, 1.72.7.dev1, 1.72.7.dev7, 1.72.7, 1.72.9, 1.73.0rc1, 1.73.0, 1.73.0.post1, 1.73.1, 1.73.2, 1.73.6rc2, 1.73.6, 1.73.6.post1, 1.73.7.dev1, 1.73.7.dev2, 1.73.7.dev3, 1.73.7.dev4, 1.73.7, 1.74.0, 1.74.0.post1, 1.74.0.post2, 1.74.1, 1.74.2, 1.74.3rc1, 1.74.3rc2, 1.74.3rc3, 1.74.3, 1.74.3.post1, 1.74.4.dev1, 1.74.4, 1.74.6, 1.74.7rc1, 1.74.7, 1.74.7.post1, 1.74.7.post2, 1.74.8.dev2, 1.74.8, 1.74.9.dev1, 1.74.9.dev2, 1.74.9, 1.74.9.post1, 1.74.9.post2, 1.74.12, 1.74.14, 1.74.15, 1.74.15.post1, 1.74.15.post2, 1.75.0, 1.75.2, 1.75.3, 1.75.4, 1.75.5.post1, 1.75.5.post2, 1.75.6, 1.75.7, 1.75.8, 1.75.9, 1.76.0, 1.76.1, 1.76.2, 1.76.3, 1.77.0, 1.77.1, 1.77.2.post1, 1.77.3, 1.77.4.dev1, 1.77.4, 1.77.5, 1.77.7, 1.78.0rc2, 1.78.0, 1.78.2, 1.78.3, 1.78.4, 1.78.5, 1.78.6, 1.78.7, 1.79.0.dev1, 1.79.0.dev2, 1.79.0.dev3, 1.79.0, 1.79.1, 1.79.2, 1.79.3.dev8, 1.79.3, 1.80.0, 1.80.5, 1.80.6, 1.80.7, 1.80.8, 1.80.9, 1.80.10, 1.80.11, 1.80.12, 1.80.13, 1.80.15, 1.80.16, 1.80.17, 1.81.0, 1.81.1, 1.81.3, 1.81.4, 1.81.5, 1.81.6, 1.81.7, 1.81.8, 1.81.9.dev1, 1.81.9, 1.81.10, 1.81.11, 1.81.12, 1.81.13, 1.81.14, 1.81.15, 1.81.16, 1.82.0, 1.82.1, 1.82.2, 1.82.3, 1.82.4, 1.82.5, 1.82.6, 1.83.0, 1.83.1, 1.83.2, 1.83.3, 1.83.4, 1.83.5, 1.83.6, 1.83.7)",
+    "timestamp": "2026-06-16T12:29:11.332948967Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-931",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: \u001b[0m\u001b[91mERROR: Ignored the following versions that require a different python version: 1.83.10 Requires-Python >=3.10,<3.14; 1.83.11 Requires-Python >=3.10,<3.14; 1.83.12 Requires-Python >=3.10,<3.14; 1.83.13 Requires-Python >=3.10,<3.14; 1.83.14 Requires-Python >=3.10,<3.14; 1.83.8 Requires-Python >=3.9,<3.14; 1.83.9 Requires-Python >=3.9,<3.14; 1.84.0 Requires-Python >=3.10,<3.14; 1.84.0.dev1 Requires-Python >=3.10,<3.14; 1.84.0.dev2 Requires-Python >=3.10,<3.14; 1.84.0rc1 Requires-Python >=3.10,<3.14; 1.84.1 Requires-Python >=3.10,<3.14; 1.84.2 Requires-Python >=3.10,<3.14; 1.84.3 Requires-Python >=3.10,<3.14; 1.84.4 Requires-Python >=3.10,<3.14; 1.84.5 Requires-Python >=3.10,<3.14; 1.84.6 Requires-Python >=3.10,<3.14; 1.84.7 Requires-Python >=3.10,<3.14; 1.84.8 Requires-Python >=3.10,<3.14; 1.85.0 Requires-Python >=3.10,<3.14; 1.85.0.dev1 Requires-Python >=3.10,<3.14; 1.85.0.dev2 Requires-Python >=3.10,<3.14; 1.85.0rc1 Requires-Python >=3.10,<3.14; 1.85.0rc2 Requires-Python >=3.10,<3.14; 1.85.1 Requires-Python >=3.10,<3.14; 1.85.2 Requires-Python >=3.10,<3.14; 1.85.3 Requires-Python >=3.10,<3.14; 1.85.4 Requires-Python >=3.10,<3.14; 1.85.5 Requires-Python >=3.10,<3.14; 1.85.6 Requires-Python >=3.10,<3.14; 1.86.0 Requires-Python >=3.10,<3.14; 1.86.0rc1 Requires-Python >=3.10,<3.14; 1.86.1 Requires-Python >=3.10,<3.14; 1.86.2 Requires-Python >=3.10,<3.14; 1.86.3 Requires-Python >=3.10,<3.14; 1.86.4 Requires-Python >=3.10,<3.14; 1.86.5 Requires-Python >=3.10,<3.14; 1.86.6 Requires-Python >=3.10,<3.14; 1.87.0 Requires-Python >=3.10,<3.14; 1.87.0.dev1 Requires-Python >=3.10,<3.14; 1.87.0rc1 Requires-Python >=3.10,<3.14; 1.87.0rc2 Requires-Python >=3.10,<3.14; 1.87.1 Requires-Python >=3.10,<3.14; 1.87.2 Requires-Python >=3.10,<3.14; 1.87.3 Requires-Python >=3.10,<3.14; 1.88.0 Requires-Python >=3.10,<3.14; 1.88.0.dev1 Requires-Python >=3.10,<3.14; 1.88.0rc1 Requires-Python >=3.10,<3.14; 1.88.0rc2 Requires-Python >=3.10,<3.14; 1.88.0rc3 Requires-Python >=3.10,<3.14; 1.88.1 Requires-Python >=3.10,<3.14; 1.88.2 Requires-Python >=3.10,<3.14; 1.89.0 Requires-Python >=3.10,<3.14; 1.89.0rc1 Requires-Python >=3.10,<3.14; 1.89.0rc2 Requires-Python >=3.10,<3.14; 1.89.1 Requires-Python >=3.10,<3.14; 2.10.0 Requires-Python >=3.6,<3.10; 2.11.0 Requires-Python >=3.6,<3.10; 2.12.0 Requires-Python >=3.6,<3.10; 2.13.0 Requires-Python >=3.6,<3.10; 2.13.1 Requires-Python >=3.6,<3.10; 2.14.0 Requires-Python >=3.6,<3.10; 2.15.0 Requires-Python >=3.6,<3.10; 2.16.0 Requires-Python >=3.6,<3.10; 2.16.1 Requires-Python >=3.6,<3.10; 2.17.0 Requires-Python >=3.6,<3.10; 2.18.0 Requires-Python >=3.6,<3.10; 2.19.0 Requires-Python >=3.6,<3.10; 2.20.0 Requires-Python >=3.6,<3.10; 2.21.0 Requires-Python >=3.6,<3.10; 2.22.0 Requires-Python >=3.6,<3.10; 2.22.1 Requires-Python >=3.6,<3.10; 2.23.0 Requires-Python >=3.6,<3.10; 2.23.1 Requires-Python >=3.6,<3.10; 2.23.2 Requires-Python >=3.6,<3.10; 2.23.3 Requires-Python >=3.6,<3.10; 2.24.0 Requires-Python >=3.6,<3.10; 2.24.1 Requires-Python >=3.6,<3.10; 2.25.0 Requires-Python >=3.6,<3.10; 2.25.1 Requires-Python >=3.6,<3.10; 2.25.2 Requires-Python >=3.6,<3.10; 2.26.0 Requires-Python >=3.6,<3.10; 2.27.0 Requires-Python >=3.6,<3.10; 2.27.1 Requires-Python >=3.6,<3.10; 2.28.0 Requires-Python >=3.6,<3.10; 2.28.1 Requires-Python >=3.6,<3.10; 2.29.0 Requires-Python >=3.6,<3.10; 2.30.0 Requires-Python >=3.6,<3.11; 2.30.1 Requires-Python >=3.6,<3.11; 2.31.0 Requires-Python >=3.6,<3.11; 2.32.0 Requires-Python >=3.6,<3.11; 2.33.0 Requires-Python >=3.6,<3.11; 2.34.0 Requires-Python >=3.6,<3.11; 2.34.1 Requires-Python >=3.6,<3.11; 2.34.2 Requires-Python >=3.6,<3.11; 2.34.3 Requires-Python >=3.6,<3.11; 2.34.4 Requires-Python >=3.6,<3.11; 2.6.2 Requires-Python >=3.6,<3.9; 2.7.0 Requires-Python >=3.6,<3.10; 2.8.0 Requires-Python >=3.6,<3.10; 2.9.0 Requires-Python >=3.6,<3.10; 3.0.0 Requires-Python >=3.6,<3.11; 3.0.0b1 Requires-Python >=3.6,<3.11; 3.0.1 Requires-Python >=3.6,<3.11; 3.1.0 Requires-Python >=3.6,<3.11; 3.2.0 Requires-Python >=3.6,<3.11; 3.3.0 Requires-Python >=3.7,<3.11; 3.3.1 Requires-Python >=3.7,<3.11; 3.3.2 Requires-Python >=3.7,<3.11; 3.3.3 Requires-Python >=3.7,<3.11; 3.3.5 Requires-Python >=3.7,<3.11; 3.3.6 Requires-Python >=3.7,<3.11",
+    "timestamp": "2026-06-16T12:29:11.331566429Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-930",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: \u001b[91mERROR: Ignored the following yanked versions: 0.1.2291, 0.1.7701, 0.1.7713",
+    "timestamp": "2026-06-16T12:29:11.330511753Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-929",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)",
+    "timestamp": "2026-06-16T12:29:11.164756775Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-928",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting jsonschema-specifications==2025.9.1 (from -r ./app/app_utils/.requirements.txt (line 315))",
+    "timestamp": "2026-06-16T12:29:11.148351712Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-927",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)",
+    "timestamp": "2026-06-16T12:29:11.105960157Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-926",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting jsonschema==4.26.0 (from -r ./app/app_utils/.requirements.txt (line 309))",
+    "timestamp": "2026-06-16T12:29:11.090087127Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-925",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading joserfc-1.7.1-py3-none-any.whl.metadata (3.1 kB)",
+    "timestamp": "2026-06-16T12:29:11.043452821Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-924",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting joserfc==1.7.1 (from -r ./app/app_utils/.requirements.txt (line 307))",
+    "timestamp": "2026-06-16T12:29:11.027613219Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-923",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)",
+    "timestamp": "2026-06-16T12:29:10.990038305Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-922",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting joblib==1.5.3 (from -r ./app/app_utils/.requirements.txt (line 305))",
+    "timestamp": "2026-06-16T12:29:10.973296827Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-921",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:11.830650100Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading jiter-0.15.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.2 kB)",
+    "timestamp": "2026-06-16T12:29:10.929393486Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-920",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting jiter==0.15.0 (from -r ./app/app_utils/.requirements.txt (line 303))",
+    "timestamp": "2026-06-16T12:29:10.911725544Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-919",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)",
+    "timestamp": "2026-06-16T12:29:10.792575517Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-918",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting jinja2==3.1.6 (from -r ./app/app_utils/.requirements.txt (line 301))",
+    "timestamp": "2026-06-16T12:29:10.776799390Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-917",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: importlib-metadata==8.7.1 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 297)) (8.7.1)",
+    "timestamp": "2026-06-16T12:29:10.746556331Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-916",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)",
+    "timestamp": "2026-06-16T12:29:10.735697583Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-915",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting idna==3.18 (from -r ./app/app_utils/.requirements.txt (line 291))",
+    "timestamp": "2026-06-16T12:29:10.719123603Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-914",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading huggingface_hub-1.19.0-py3-none-any.whl.metadata (14 kB)",
+    "timestamp": "2026-06-16T12:29:10.669360043Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-913",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting huggingface-hub==1.19.0 (from -r ./app/app_utils/.requirements.txt (line 289))",
+    "timestamp": "2026-06-16T12:29:10.653517369Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-912",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading httpx_sse-0.4.3-py3-none-any.whl.metadata (9.7 kB)",
+    "timestamp": "2026-06-16T12:29:10.586004089Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-911",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting httpx-sse==0.4.3 (from -r ./app/app_utils/.requirements.txt (line 287))",
+    "timestamp": "2026-06-16T12:29:10.570503935Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-910",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)",
+    "timestamp": "2026-06-16T12:29:10.535755755Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-909",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting httpx==0.28.1 (from -r ./app/app_utils/.requirements.txt (line 279))",
+    "timestamp": "2026-06-16T12:29:10.520232549Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-908",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading httplib2-0.31.2-py3-none-any.whl.metadata (2.2 kB)",
+    "timestamp": "2026-06-16T12:29:10.479720173Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-907",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting httplib2==0.31.2 (from -r ./app/app_utils/.requirements.txt (line 275))",
+    "timestamp": "2026-06-16T12:29:10.464049878Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-906",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)",
+    "timestamp": "2026-06-16T12:29:10.425082603Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-905",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting httpcore==1.0.9 (from -r ./app/app_utils/.requirements.txt (line 273))",
+    "timestamp": "2026-06-16T12:29:10.408887637Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-904",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading hf_xet-1.5.1-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)",
+    "timestamp": "2026-06-16T12:29:10.369016108Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-903",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting hf-xet==1.5.1 (from -r ./app/app_utils/.requirements.txt (line 271))",
+    "timestamp": "2026-06-16T12:29:10.353303642Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-902",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: h11==0.16.0 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 267)) (0.16.0)",
+    "timestamp": "2026-06-16T12:29:10.299377468Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-901",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading grpcio_status-1.81.1-py3-none-any.whl.metadata (1.2 kB)",
+    "timestamp": "2026-06-16T12:29:10.290393966Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-900",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting grpcio-status==1.81.1 (from -r ./app/app_utils/.requirements.txt (line 263))",
+    "timestamp": "2026-06-16T12:29:10.274018212Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-899",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading grpcio-1.81.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.7 kB)",
+    "timestamp": "2026-06-16T12:29:10.222358576Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-898",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:10.822840932Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting grpcio==1.81.1 (from -r ./app/app_utils/.requirements.txt (line 242))",
+    "timestamp": "2026-06-16T12:29:10.206114036Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-897",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading grpc_interceptor-0.15.4-py3-none-any.whl.metadata (8.4 kB)",
+    "timestamp": "2026-06-16T12:29:09.565861325Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-896",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting grpc-interceptor==0.15.4 (from -r ./app/app_utils/.requirements.txt (line 240))",
+    "timestamp": "2026-06-16T12:29:09.549874505Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-895",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading grpc_google_iam_v1-0.14.4-py3-none-any.whl.metadata (9.1 kB)",
+    "timestamp": "2026-06-16T12:29:09.513674708Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-894",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting grpc-google-iam-v1==0.14.4 (from -r ./app/app_utils/.requirements.txt (line 229))",
+    "timestamp": "2026-06-16T12:29:09.498097154Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-893",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading graphviz-0.21-py3-none-any.whl.metadata (12 kB)",
+    "timestamp": "2026-06-16T12:29:09.457977391Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-892",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting graphviz==0.21 (from -r ./app/app_utils/.requirements.txt (line 227))",
+    "timestamp": "2026-06-16T12:29:09.441933881Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-891",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading googleapis_common_protos-1.75.0-py3-none-any.whl.metadata (8.6 kB)",
+    "timestamp": "2026-06-16T12:29:09.399992888Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-890",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting googleapis-common-protos==1.75.0 (from -r ./app/app_utils/.requirements.txt (line 220))",
+    "timestamp": "2026-06-16T12:29:09.382826101Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-889",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_resumable_media-2.10.0-py3-none-any.whl.metadata (2.2 kB)",
+    "timestamp": "2026-06-16T12:29:09.340850577Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-888",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-resumable-media==2.10.0 (from -r ./app/app_utils/.requirements.txt (line 216))",
+    "timestamp": "2026-06-16T12:29:09.325312467Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-887",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_genai-1.75.0-py3-none-any.whl.metadata (52 kB)",
+    "timestamp": "2026-06-16T12:29:09.277416023Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-886",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-genai==1.75.0 (from -r ./app/app_utils/.requirements.txt (line 212))",
+    "timestamp": "2026-06-16T12:29:09.261614253Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-885",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: google-crc32c==1.8.0 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 207)) (1.8.0)",
+    "timestamp": "2026-06-16T12:29:09.222968481Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-884",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_trace-1.19.0-py3-none-any.whl.metadata (9.6 kB)",
+    "timestamp": "2026-06-16T12:29:09.211948111Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-883",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-trace==1.19.0 (from -r ./app/app_utils/.requirements.txt (line 203))",
+    "timestamp": "2026-06-16T12:29:09.195664022Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-882",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_storage_control-1.12.0-py3-none-any.whl.metadata (9.8 kB)",
+    "timestamp": "2026-06-16T12:29:09.153812421Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-881",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-storage-control==1.12.0 (from -r ./app/app_utils/.requirements.txt (line 201))",
+    "timestamp": "2026-06-16T12:29:09.137351941Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-880",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_storage-3.12.0-py3-none-any.whl.metadata (15 kB)",
+    "timestamp": "2026-06-16T12:29:09.096784787Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-879",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-storage==3.12.0 (from -r ./app/app_utils/.requirements.txt (line 196))",
+    "timestamp": "2026-06-16T12:29:09.078901351Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-878",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_speech-2.40.0-py3-none-any.whl.metadata (9.5 kB)",
+    "timestamp": "2026-06-16T12:29:09.031278792Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-877",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-speech==2.40.0 (from -r ./app/app_utils/.requirements.txt (line 194))",
+    "timestamp": "2026-06-16T12:29:09.015546293Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-876",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_spanner-3.68.0-py3-none-any.whl.metadata (16 kB)",
+    "timestamp": "2026-06-16T12:29:08.971853445Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-875",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:09.817507189Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-spanner==3.68.0 (from -r ./app/app_utils/.requirements.txt (line 190))",
+    "timestamp": "2026-06-16T12:29:08.954956047Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-874",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_secret_manager-2.29.0-py3-none-any.whl.metadata (9.6 kB)",
+    "timestamp": "2026-06-16T12:29:08.906624852Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-873",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-secret-manager==2.29.0 (from -r ./app/app_utils/.requirements.txt (line 188))",
+    "timestamp": "2026-06-16T12:29:08.890515735Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-872",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_resource_manager-1.17.0-py3-none-any.whl.metadata (9.7 kB)",
+    "timestamp": "2026-06-16T12:29:08.846931385Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-871",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-resource-manager==1.17.0 (from -r ./app/app_utils/.requirements.txt (line 186))",
+    "timestamp": "2026-06-16T12:29:08.831259471Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-870",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_pubsub-2.39.0-py3-none-any.whl.metadata (14 kB)",
+    "timestamp": "2026-06-16T12:29:08.789755911Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-869",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-pubsub==2.39.0 (from -r ./app/app_utils/.requirements.txt (line 184))",
+    "timestamp": "2026-06-16T12:29:08.773985708Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-868",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_monitoring-2.31.0-py3-none-any.whl.metadata (9.6 kB)",
+    "timestamp": "2026-06-16T12:29:08.722805641Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-867",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-monitoring==2.31.0 (from -r ./app/app_utils/.requirements.txt (line 180))",
+    "timestamp": "2026-06-16T12:29:08.705787025Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-866",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_logging-3.16.0-py3-none-any.whl.metadata (10.0 kB)",
+    "timestamp": "2026-06-16T12:29:08.661869077Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-865",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-logging==3.16.0 (from -r ./app/app_utils/.requirements.txt (line 175))",
+    "timestamp": "2026-06-16T12:29:08.646169864Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-864",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_iam-2.23.0-py3-none-any.whl.metadata (9.9 kB)",
+    "timestamp": "2026-06-16T12:29:08.606067131Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-863",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-iam==2.23.0 (from -r ./app/app_utils/.requirements.txt (line 173))",
+    "timestamp": "2026-06-16T12:29:08.589940641Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-862",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_discoveryengine-0.13.12-py3-none-any.whl.metadata (9.6 kB)",
+    "timestamp": "2026-06-16T12:29:08.550860019Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-861",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-discoveryengine==0.13.12 (from -r ./app/app_utils/.requirements.txt (line 171))",
+    "timestamp": "2026-06-16T12:29:08.534790320Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-860",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_dataplex-2.20.0-py3-none-any.whl.metadata (9.5 kB)",
+    "timestamp": "2026-06-16T12:29:08.495254890Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-859",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-dataplex==2.20.0 (from -r ./app/app_utils/.requirements.txt (line 169))",
+    "timestamp": "2026-06-16T12:29:08.479640496Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-858",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_core-2.6.0-py3-none-any.whl.metadata (2.8 kB)",
+    "timestamp": "2026-06-16T12:29:08.439541760Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-857",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-core==2.6.0 (from -r ./app/app_utils/.requirements.txt (line 162))",
+    "timestamp": "2026-06-16T12:29:08.423830755Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-856",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_bigtable-2.38.0-py3-none-any.whl.metadata (10 kB)",
+    "timestamp": "2026-06-16T12:29:08.382650519Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-855",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-bigtable==2.38.0 (from -r ./app/app_utils/.requirements.txt (line 160))",
+    "timestamp": "2026-06-16T12:29:08.367061453Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-854",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_bigquery_storage-2.39.0-py3-none-any.whl.metadata (9.7 kB)",
+    "timestamp": "2026-06-16T12:29:08.314342086Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-853",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-bigquery-storage==2.39.0 (from -r ./app/app_utils/.requirements.txt (line 158))",
+    "timestamp": "2026-06-16T12:29:08.298473356Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-852",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_bigquery-3.42.0-py3-none-any.whl.metadata (8.0 kB)",
+    "timestamp": "2026-06-16T12:29:08.253899265Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-851",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-bigquery==3.42.0 (from -r ./app/app_utils/.requirements.txt (line 154))",
+    "timestamp": "2026-06-16T12:29:08.237724114Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-850",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_audit_log-0.6.0-py3-none-any.whl.metadata (9.1 kB)",
+    "timestamp": "2026-06-16T12:29:08.182011055Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-849",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-audit-log==0.6.0 (from -r ./app/app_utils/.requirements.txt (line 152))",
+    "timestamp": "2026-06-16T12:29:08.166233106Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-848",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_appengine_logging-1.10.0-py3-none-any.whl.metadata (9.5 kB)",
+    "timestamp": "2026-06-16T12:29:08.131082Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-847",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-appengine-logging==1.10.0 (from -r ./app/app_utils/.requirements.txt (line 150))",
+    "timestamp": "2026-06-16T12:29:08.115414246Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-846",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_cloud_aiplatform-1.157.0-py2.py3-none-any.whl.metadata (50 kB)",
+    "timestamp": "2026-06-16T12:29:08.003414772Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-845",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-cloud-aiplatform==1.157.0 (from -r ./app/app_utils/.requirements.txt (line 146))",
+    "timestamp": "2026-06-16T12:29:07.987517459Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-844",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:08.832024084Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_auth_oauthlib-1.4.0-py3-none-any.whl.metadata (2.6 kB)",
+    "timestamp": "2026-06-16T12:29:07.929952378Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-843",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-auth-oauthlib==1.4.0 (from -r ./app/app_utils/.requirements.txt (line 144))",
+    "timestamp": "2026-06-16T12:29:07.913975717Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-842",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_auth_httplib2-0.4.0-py3-none-any.whl.metadata (3.0 kB)",
+    "timestamp": "2026-06-16T12:29:07.876481153Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-841",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-auth-httplib2==0.4.0 (from -r ./app/app_utils/.requirements.txt (line 142))",
+    "timestamp": "2026-06-16T12:29:07.861032643Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-840",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_auth-2.55.0-py3-none-any.whl.metadata (5.1 kB)",
+    "timestamp": "2026-06-16T12:29:07.823023786Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-839",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-auth==2.55.0 (from -r ./app/app_utils/.requirements.txt (line 114))",
+    "timestamp": "2026-06-16T12:29:07.806918155Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-838",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_api_python_client-2.197.0-py3-none-any.whl.metadata (7.0 kB)",
+    "timestamp": "2026-06-16T12:29:07.748984623Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-837",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-api-python-client==2.197.0 (from -r ./app/app_utils/.requirements.txt (line 112))",
+    "timestamp": "2026-06-16T12:29:07.733209463Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-836",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_api_core-2.31.0-py3-none-any.whl.metadata (3.2 kB)",
+    "timestamp": "2026-06-16T12:29:07.646673748Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-835",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-api-core==2.31.0 (from -r ./app/app_utils/.requirements.txt (line 90))",
+    "timestamp": "2026-06-16T12:29:07.631523411Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-834",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading google_adk-1.35.1-py3-none-any.whl.metadata (15 kB)",
+    "timestamp": "2026-06-16T12:29:07.566831995Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-833",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting google-adk==1.35.1 (from -r ./app/app_utils/.requirements.txt (line 88))",
+    "timestamp": "2026-06-16T12:29:07.549739368Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-832",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading gcsfs-2026.5.0-py3-none-any.whl.metadata (4.5 kB)",
+    "timestamp": "2026-06-16T12:29:07.508259750Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-831",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting gcsfs==2026.5.0 (from -r ./app/app_utils/.requirements.txt (line 86))",
+    "timestamp": "2026-06-16T12:29:07.492607925Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-830",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading fsspec-2026.6.0-py3-none-any.whl.metadata (10 kB)",
+    "timestamp": "2026-06-16T12:29:07.431038688Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-829",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting fsspec==2026.6.0 (from -r ./app/app_utils/.requirements.txt (line 82))",
+    "timestamp": "2026-06-16T12:29:07.414758842Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-828",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading frozenlist-1.8.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)",
+    "timestamp": "2026-06-16T12:29:07.369677719Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-827",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting frozenlist==1.8.0 (from -r ./app/app_utils/.requirements.txt (line 78))",
+    "timestamp": "2026-06-16T12:29:07.353249552Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-826",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading filelock-3.29.4-py3-none-any.whl.metadata (2.0 kB)",
+    "timestamp": "2026-06-16T12:29:07.250404444Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-825",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting filelock==3.29.4 (from -r ./app/app_utils/.requirements.txt (line 76))",
+    "timestamp": "2026-06-16T12:29:07.234164236Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-824",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading fastuuid-0.14.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.1 kB)",
+    "timestamp": "2026-06-16T12:29:07.191651667Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-823",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting fastuuid==0.14.0 (from -r ./app/app_utils/.requirements.txt (line 74))",
+    "timestamp": "2026-06-16T12:29:07.175260992Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-822",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading fastapi-0.137.1-py3-none-any.whl.metadata (26 kB)",
+    "timestamp": "2026-06-16T12:29:07.107364309Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-821",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting fastapi==0.137.1 (from -r ./app/app_utils/.requirements.txt (line 72))",
+    "timestamp": "2026-06-16T12:29:07.091493450Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-820",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading docstring_parser-0.18.0-py3-none-any.whl.metadata (3.5 kB)",
+    "timestamp": "2026-06-16T12:29:07.027771285Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-819",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting docstring-parser==0.18.0 (from -r ./app/app_utils/.requirements.txt (line 70))",
+    "timestamp": "2026-06-16T12:29:07.009580790Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-818",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)",
+    "timestamp": "2026-06-16T12:29:06.974261064Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-817",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:07.829102398Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting distro==1.9.0 (from -r ./app/app_utils/.requirements.txt (line 66))",
+    "timestamp": "2026-06-16T12:29:06.958533836Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-816",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading decorator-5.3.1-py3-none-any.whl.metadata (3.9 kB)",
+    "timestamp": "2026-06-16T12:29:06.923567053Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-815",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting decorator==5.3.1 (from -r ./app/app_utils/.requirements.txt (line 64))",
+    "timestamp": "2026-06-16T12:29:06.907283342Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-814",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading cryptography-49.0.0-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.3 kB)",
+    "timestamp": "2026-06-16T12:29:06.868685964Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-813",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting cryptography==49.0.0 (from -r ./app/app_utils/.requirements.txt (line 57))",
+    "timestamp": "2026-06-16T12:29:06.852911990Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-812",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: cloudpickle==3.1.2 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 55)) (3.1.2)",
+    "timestamp": "2026-06-16T12:29:06.621340489Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-811",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading click-8.4.1-py3-none-any.whl.metadata (2.6 kB)",
+    "timestamp": "2026-06-16T12:29:06.612140111Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-810",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting click==8.4.1 (from -r ./app/app_utils/.requirements.txt (line 48))",
+    "timestamp": "2026-06-16T12:29:06.596543996Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-809",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: charset-normalizer==3.4.7 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 46)) (3.4.7)",
+    "timestamp": "2026-06-16T12:29:06.565729794Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-808",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: cffi==2.0.0 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 44)) (2.0.0)",
+    "timestamp": "2026-06-16T12:29:06.564949424Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-807",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading certifi-2026.5.20-py3-none-any.whl.metadata (2.5 kB)",
+    "timestamp": "2026-06-16T12:29:06.554039290Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-806",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting certifi==2026.5.20 (from -r ./app/app_utils/.requirements.txt (line 38))",
+    "timestamp": "2026-06-16T12:29:06.537999642Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-805",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading authlib-1.7.2-py2.py3-none-any.whl.metadata (10 kB)",
+    "timestamp": "2026-06-16T12:29:06.496152471Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-804",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting authlib==1.7.2 (from -r ./app/app_utils/.requirements.txt (line 36))",
+    "timestamp": "2026-06-16T12:29:06.479539334Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-803",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)",
+    "timestamp": "2026-06-16T12:29:06.435309470Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-802",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting attrs==26.1.0 (from -r ./app/app_utils/.requirements.txt (line 31))",
+    "timestamp": "2026-06-16T12:29:06.419431674Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-801",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading anyio-4.14.0-py3-none-any.whl.metadata (4.6 kB)",
+    "timestamp": "2026-06-16T12:29:06.379589895Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-800",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting anyio==4.14.0 (from -r ./app/app_utils/.requirements.txt (line 22))",
+    "timestamp": "2026-06-16T12:29:06.363675382Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-799",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: annotated-types==0.7.0 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 20)) (0.7.0)",
+    "timestamp": "2026-06-16T12:29:06.331650577Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-798",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Requirement already satisfied: annotated-doc==0.0.4 in ./.venv/lib/python3.14/site-packages (from -r ./app/app_utils/.requirements.txt (line 16)) (0.0.4)",
+    "timestamp": "2026-06-16T12:29:06.330658727Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-797",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading alembic-1.18.4-py3-none-any.whl.metadata (7.2 kB)",
+    "timestamp": "2026-06-16T12:29:06.320618958Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-796",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting alembic==1.18.4 (from -r ./app/app_utils/.requirements.txt (line 14))",
+    "timestamp": "2026-06-16T12:29:06.304136565Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-795",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading aiosqlite-0.22.1-py3-none-any.whl.metadata (4.3 kB)",
+    "timestamp": "2026-06-16T12:29:06.258447266Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-794",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting aiosqlite==0.22.1 (from -r ./app/app_utils/.requirements.txt (line 12))",
+    "timestamp": "2026-06-16T12:29:06.242644050Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-793",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)",
+    "timestamp": "2026-06-16T12:29:06.207026266Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-792",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting aiosignal==1.4.0 (from -r ./app/app_utils/.requirements.txt (line 10))",
+    "timestamp": "2026-06-16T12:29:06.190195843Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-791",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading aiohttp-3.14.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)",
+    "timestamp": "2026-06-16T12:29:06.150782169Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-790",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:06.803026626Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting aiohttp==3.14.1 (from -r ./app/app_utils/.requirements.txt (line 5))",
+    "timestamp": "2026-06-16T12:29:06.134362393Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-789",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:05.796962588Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:   Downloading aiohappyeyeballs-2.6.2-py3-none-any.whl.metadata (5.9 kB)",
+    "timestamp": "2026-06-16T12:29:05.446416020Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-788",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:05.796962588Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: Collecting aiohappyeyeballs==2.6.2 (from -r ./app/app_utils/.requirements.txt (line 3))",
+    "timestamp": "2026-06-16T12:29:05.375062530Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-787",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via importlib-metadata",
+    "timestamp": "2026-06-16T12:29:02.525974458Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-786",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: zipp==4.1.0",
+    "timestamp": "2026-06-16T12:29:02.525974041Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-785",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via aiohttp",
+    "timestamp": "2026-06-16T12:29:02.525973630Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-784",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: yarl==1.24.2",
+    "timestamp": "2026-06-16T12:29:02.525973201Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-783",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via opentelemetry-instrumentation",
+    "timestamp": "2026-06-16T12:29:02.525972770Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-782",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: wrapt==2.2.1",
+    "timestamp": "2026-06-16T12:29:02.525972298Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-781",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-genai",
+    "timestamp": "2026-06-16T12:29:02.525971774Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-780",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-adk",
+    "timestamp": "2026-06-16T12:29:02.525971235Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-779",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via",
+    "timestamp": "2026-06-16T12:29:02.525970825Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-778",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: websockets==15.0.1",
+    "timestamp": "2026-06-16T12:29:02.525970407Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-777",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via google-adk",
+    "timestamp": "2026-06-16T12:29:02.525969986Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-776",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: watchdog==6.0.0",
+    "timestamp": "2026-06-16T12:29:02.525969436Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-775",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   mcp",
+    "timestamp": "2026-06-16T12:29:02.525969029Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-774",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-adk",
+    "timestamp": "2026-06-16T12:29:02.525968611Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-773",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via",
+    "timestamp": "2026-06-16T12:29:02.525968187Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-772",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: uvicorn==0.49.0",
+    "timestamp": "2026-06-16T12:29:02.525967824Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-771",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via requests",
+    "timestamp": "2026-06-16T12:29:02.525967398Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-770",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: urllib3==2.7.0",
+    "timestamp": "2026-06-16T12:29:02.525966973Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-769",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via google-api-python-client",
+    "timestamp": "2026-06-16T12:29:02.525966528Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-768",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: uritemplate==4.2.0",
+    "timestamp": "2026-06-16T12:29:02.525966065Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-767",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via google-adk",
+    "timestamp": "2026-06-16T12:29:02.525965676Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-766",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: tzlocal==5.4",
+    "timestamp": "2026-06-16T12:29:02.525965248Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-765",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   pydantic-settings",
+    "timestamp": "2026-06-16T12:29:02.525964810Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-764",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   pydantic",
+    "timestamp": "2026-06-16T12:29:02.525964400Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-763",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   mcp",
+    "timestamp": "2026-06-16T12:29:02.525963974Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-762",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   fastapi",
+    "timestamp": "2026-06-16T12:29:02.525963535Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-761",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     # via",
+    "timestamp": "2026-06-16T12:29:02.525963015Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-760",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3: typing-inspection==0.4.2",
+    "timestamp": "2026-06-16T12:29:02.525962619Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-759",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   typing-inspection",
+    "timestamp": "2026-06-16T12:29:02.525962038Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-758",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   starlette",
+    "timestamp": "2026-06-16T12:29:02.525961703Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-757",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   sqlalchemy",
+    "timestamp": "2026-06-16T12:29:02.525961323Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-756",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   referencing",
+    "timestamp": "2026-06-16T12:29:02.525961032Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-755",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   pyopenssl",
+    "timestamp": "2026-06-16T12:29:02.525960649Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-754",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   pydantic-core",
+    "timestamp": "2026-06-16T12:29:02.525960277Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-753",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   pydantic",
+    "timestamp": "2026-06-16T12:29:02.525959921Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-752",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   opentelemetry-semantic-conventions",
+    "timestamp": "2026-06-16T12:29:02.525959546Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-751",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   opentelemetry-sdk",
+    "timestamp": "2026-06-16T12:29:02.525959094Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-750",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   opentelemetry-resourcedetector-gcp",
+    "timestamp": "2026-06-16T12:29:02.525958576Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-749",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   opentelemetry-exporter-otlp-proto-http",
+    "timestamp": "2026-06-16T12:29:02.525957701Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-748",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   opentelemetry-api",
+    "timestamp": "2026-06-16T12:29:02.525957236Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-747",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   openai",
+    "timestamp": "2026-06-16T12:29:02.525956890Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-746",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   mcp",
+    "timestamp": "2026-06-16T12:29:02.525956576Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-745",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   huggingface-hub",
+    "timestamp": "2026-06-16T12:29:02.525956029Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-744",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   grpcio",
+    "timestamp": "2026-06-16T12:29:02.525955612Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-743",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-genai",
+    "timestamp": "2026-06-16T12:29:02.525955139Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-742",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-cloud-aiplatform",
+    "timestamp": "2026-06-16T12:29:02.525954604Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-741",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   google-adk",
+    "timestamp": "2026-06-16T12:29:02.525953709Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-740",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   fastapi",
+    "timestamp": "2026-06-16T12:29:02.525953203Z"
+  },
+  {
+    "insertId": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5-739",
+    "labels": {
+      "build_id": "3bcbd1e1-db95-4d33-b8ad-92fcef1edad5",
+      "build_step": "Step #3"
+    },
+    "logName": "projects/ce-testing-465204/logs/aiplatform.googleapis.com%2Freasoning_engine_build",
+    "receiveTimestamp": "2026-06-16T12:29:02.867841490Z",
+    "resource": {
+      "labels": {
+        "location": "",
+        "reasoning_engine_id": "1814282146760622080",
+        "resource_container": "526827734705"
+      },
+      "type": "aiplatform.googleapis.com/ReasoningEngine"
+    },
+    "severity": "INFO",
+    "textPayload": "Step #3:     #   anyio",
+    "timestamp": "2026-06-16T12:29:02.525951995Z"
+  }
+]

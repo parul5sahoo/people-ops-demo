@@ -1,0 +1,12 @@
+Candidate Name: Priya Sharma
+Candidate ID: CAND-006
+Applied Job ID: JOB-DATA-01
+Target Role: Data Scientist
+Extracted Experience: 3 years
+Extracted Skills: Python, SQL, R, Pandas, NumPy, Scikit-Learn
+
+=== RESUME TEXT SUMMARY ===
+Data Scientist with 3 years of experience deploying machine learning pipelines. Expert in exploratory data analysis using Python and heavy SQL optimization.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Local candidate with split availability.

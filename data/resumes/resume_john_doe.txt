@@ -1,0 +1,24 @@
+Name: John Doe
+Email: john.doe@gmail.com
+Role Applied: Data Engineer
+
+Professional Summary:
+Motivated Data Engineer with 4+ years of professional experience building scalable ETL pipelines, database schemas, and analytics platforms. Skilled in SQL, Python, and big data orchestration. Experienced in ingesting raw files, chunking, deduplicating, and loaded structured tables to warehouse engines.
+
+Technical Skills:
+- Languages: Python, SQL, Bash
+- Big Data: PySpark, Spark, Apache Airflow, MapReduce
+- Databases: PostgreSQL, MySQL, Redshift
+- Cloud Platforms: AWS (S3, Redshift, EC2)
+- Methodologies: ETL design, dimensional modeling, automated cron scheduling, schema validation
+
+Work Experience:
+Data Engineer | DataStream Analytics (2022 - Present)
+- Programmed and maintained 20+ Python ETL pipelines, processing over 10 million transactions daily.
+- Optimized slow SQL analytics queries on Amazon Redshift, reducing runtimes by 30%.
+- Configured Apache Airflow DAGs for reliable daily batch processing and automatic alerts.
+
+Junior Data Analyst | InfoTech Systems (2020 - 2022)
+- Created custom SQL reporting dashboards for business leadership.
+- Audited data quality across PostgreSQL tables to catch and delete duplicate profiles.
+- Wrote Python automation scripts to parse, clean, and standardize JSON vendor payloads.

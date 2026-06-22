@@ -1,0 +1,12 @@
+Candidate Name: Yuki Tanaka
+Candidate ID: CAND-007
+Applied Job ID: JOB-QA-01
+Target Role: QA Engineer
+Extracted Experience: 6 years
+Extracted Skills: Selenium, Python, Automated Testing, CI/CD, JIRA, Regression Testing
+
+=== RESUME TEXT SUMMARY ===
+Senior QA Automation Engineer with 6 years designing robust test automation frameworks using Selenium. Experienced in establishing QA gates within CI/CD pipelines.
+
+=== ADDITIONAL RECRUITER NOTES ===
+Early time zone. 9 AM JST is 5:30 AM IST.

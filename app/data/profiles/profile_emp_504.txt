@@ -1,0 +1,10 @@
+Employee ID: EMP-504
+Current Role: Product Manager
+Matched Job ID: JOB-PM-01
+Years at Company: 4
+Total Experience: 6 years
+Skills and Competencies: Product Strategy, Agile, Scrum, SQL, Mixpanel
+Performance Rating: Outstanding
+
+=== BACKGROUND SUMMARY ===
+Driven PM who successfully launched our core subscription offering. Highly analytical, leveraging automated data dashboards to drive sprint decisions.

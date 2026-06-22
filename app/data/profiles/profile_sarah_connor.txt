@@ -1,0 +1,19 @@
+Employee Name: Sarah Connor
+Role: Senior Frontend Developer (Top Performer)
+Department: Engineering (UI/UX Platform)
+Rating: Exceeds Expectations (Consistent Top Performer)
+
+Professional Summary:
+Highly motivated Senior Frontend Developer with 6+ years of experience specializing in complex React applications, design systems development, state management, and performance optimization. Sarah is a driver of semantic HTML, accessibility (WCAG AA compliance), CSS/SCSS architecture, and modern build tooling.
+
+Technical Skills:
+- Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS
+- Frameworks & Libraries: React, Next.js, Redux Toolkit, TailwindCSS
+- Performance & Core Web Vitals: LCP, INP optimizations, code-splitting, lazy-loading, browser devtools profiling
+- Tools & Methodologies: Webpack, Vite, Git, Jest, Testing Library, Chromatic, Storybook
+- Best Practices: Web Accessibility (a11y), responsive design, cross-browser compatibility, component-driven design
+
+Core Competencies & Soft Skills:
+- Outstanding peer collaboration, mentor to junior developers.
+- Proactive communicator, translates complex design guidelines into reusable, accessible frontend architecture.
+- Self-starter with high ownership of UI/UX standards.

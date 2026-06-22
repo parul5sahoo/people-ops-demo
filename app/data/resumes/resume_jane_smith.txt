@@ -1,0 +1,24 @@
+Name: Jane Smith
+Email: jane.smith@gmail.com
+Role Applied: Senior Frontend Engineer
+
+Professional Summary:
+Passionate Frontend Developer with 5 years of professional experience building highly interactive web applications. Expert in React and responsive design. Dedicated to creating high-performance components, clean user interfaces, and ensuring cross-browser styling parity. Experience collaborating with product and design teams in fast-paced startup environments.
+
+Technical Skills:
+- Languages: JavaScript (ES6), HTML5, CSS3, SCSS
+- Frameworks: React, Next.js, Redux
+- UI Tools: TailwindCSS, Material UI, Storybook
+- Build Tools: Vite, npm, Webpack
+- Methodologies: Responsive layouts, component styling, Git workflows, Agile Scrum
+
+Work Experience:
+Frontend Developer | DevStartup Inc. (2023 - Present)
+- Led UI rewrite of core e-commerce product from scratch, improving PageSpeed metrics (LCP) by 15%.
+- Implemented a unified design system with React, styling with TailwindCSS, and documenting in Storybook.
+- Reduced overall bundle size by 20% through lazy-loading and dynamic imports.
+
+Software Engineer (UI) | WebCraft Solutions (2021 - 2023)
+- Designed and built responsive client dashboards using React, Redux, and SCSS.
+- Fixed 50+ layout and responsive styling bugs across iOS and desktop Safari.
+- Configured CI/CD pipelines to build and deploy static sites to AWS S3.

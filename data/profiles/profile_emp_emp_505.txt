@@ -1,0 +1,10 @@
+Employee ID: EMP-505
+Current Role: QA Engineer
+Matched Job ID: JOB-QA-01
+Years at Company: 2.5
+Total Experience: 5 years
+Skills and Competencies: Selenium, Python, Automated Testing, JIRA, Postman
+Performance Rating: Strong Performer
+
+=== BACKGROUND SUMMARY ===
+Built our shared automated regression suite from scratch. Successfully reduced QA deployment turnaround times by implementing parallel execution.
